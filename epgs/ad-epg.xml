@@ -134810,15 +134810,6 @@
     <display-name lang="de">Sky Sport Top Event</display-name>
     <url>http://www.tvtoday.de</url>
   </channel>
-  <programme start="20261129011500 +0000" stop="20261129032000 +0000" channel="sportdigital.Fussball.de">
-    <title lang="de">Fußball: A-League</title>
-    <sub-title lang="de">Central Coast Mariners – Auckland FC (6. Spieltag)</sub-title>
-    <desc lang="de">Fußball fristete in Australien lange Zeit ein Dasein als Randsportart, erfreut sich aber zunehmender Beliebtheit. In der höchsten Spielklasse sind neun australische und ein neuseeländischer Club vertreten. 2006 wechselte der australische Fußballverband zur Asian Football Confederation. Seitdem messen sich die Spieler der australischen Nationalmannschaft und der Fußballclubs mit Gegnern aus Asien. (Senderinfo).</desc>
-    <date>2026</date>
-    <category lang="de">Fußball</category>
-    <icon src="http://img.tvspielfilm.de/38/9f/23/6ab7848c207c32108a239f38.jpeg" />
-    <country lang="de">AUS</country>
-  </programme>
   <programme start="20261129032000 +0000" stop="20261129052500 +0000" channel="sportdigital.Fussball.de">
     <title lang="de">Fußball: Saudi Pro League</title>
     <sub-title lang="de">Al-Hazm – Al-Nassr (13. Spieltag)</sub-title>
@@ -135237,21 +135228,154 @@
     <icon src="http://img.tvspielfilm.de/86/f9/10/6a578a8d37d24c784f10f986.jpeg" />
     <country lang="de">GB</country>
   </programme>
-  <programme start="20261129000500 +0000" stop="20261129010500 +0000" channel="Sky.Sport.Bundesliga.de">
-    <title lang="de">Fußball: Bundesliga</title>
-    <sub-title lang="de">Alle Spiele, alle Stimmen, 11. Spieltag</sub-title>
-    <desc lang="de">Der Rückblick auf die vergangenen Samstagspartien: Sky liefert in "Alle Spiele, alle Stimmen" alle Infos und Highlights der Samstagsmatches in der Bundesliga. (Senderinfo).</desc>
-    <category lang="de">1. Bundesliga</category>
-    <icon src="http://img.tvspielfilm.de/17/c9/35/60dab9508189657f8135c917.jpeg" />
-    <country lang="de">D</country>
-  </programme>
-  <programme start="20261129010500 +0000" stop="20261129020500 +0000" channel="Sky.Sport.Bundesliga.de">
-    <title lang="de">Fußball: 2. Bundesliga, Alle Spiele, alle Tore</title>
-    <sub-title lang="de">Die Vodafone Highlight-Show, 11. Spieltag, Samstag komplett</sub-title>
-    <desc lang="de">Der 13. Spieltag mit Hertha BSC – Karlsruher SC, Dynamo Dresden – FC St. Pauli, Holstein Kiel – 1. FC Kaiserslautern und VfL Osnabrück – Hannover 96. (Senderinfo).</desc>
+  <programme start="20261202054500 +0000" stop="20261202074500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Eredivisie</title>
+    <sub-title lang="de">PSV Eindhoven – Go Ahead Eagles (14. Spieltag)</sub-title>
+    <desc lang="de">In der höchsten Spielklasse des niederländischen Fußballs treten derzeit 18 Mannschaften an 34 Spieltagen gegeneinander an. Dabei wird die "Eredivisie" von den Vereinen Ajax Amsterdam, dem PSV Eindhoven und Feyenoord Rotterdam dominiert. In den letzten Jahren konnten jedoch auch der AZ Alkmaar (in der Saison 2008/09) und Twente Enschede (in der Saison 2009/10) Meisterschaften feiern. (Senderinfo).</desc>
     <date>2026</date>
     <category lang="de">Fußball</category>
-    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <icon src="http://img.tvspielfilm.de/98/2b/1a/6a5bbecc37d24c784f1a2b98.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261202074500 +0000" stop="20261202094500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Primeira Liga</title>
+    <sub-title lang="de">FC Porto – Sporting Lissabon (12. Spieltag)</sub-title>
+    <desc lang="de">Willkommen zur höchsten Spielklasse im portugiesischen Männerfußball. Eine Saison erstreckt sich über 34 Spieltage, wobei die Partien von Mitte August bis Ende Mai oder Anfang Juni ausgetragen werden. Ausnahmen werden gemacht, wenn eine Welt- oder Europameisterschaft stattfindet, dann endet die Spielzeit zumeist bereits im April. Dominiert wird die Liga vom FC Porto und von Benfica Lissabon. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/b9/22/40/6af0d55e328b063a1f4022b9.jpeg" />
+    <country lang="de">P</country>
+  </programme>
+  <programme start="20261202094500 +0000" stop="20261202101500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Brasilien! Alle Tore</title>
+    <sub-title lang="de">Highlights Campeonato Brasileiro (37. Spieltag)</sub-title>
+    <desc lang="de">Die brasilianische Fußballmeisterschaft wird "Campeonato Brasileiro de Futebol" oder kurz "Brasileirão" genannt. In dem Magazin werden alle Tore der höchsten Spielklasse, der nach europäischem Muster angelegten Série A, gezeigt. Zwanzig Teams kämpfen um den Meistertitel. Die Emotionen sind unbeschreiblich und dass der brasilianische Fußball viele Stars hervorbringt, ist jedem Fußballfan bekannt. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/e8/bd/16/6ab23f7e207c32108a16bde8.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202101500 +0000" stop="20261202104500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Polen! Alle Tore</title>
+    <sub-title lang="de">Highlights Ekstraklasa (16. Spieltag)</sub-title>
+    <desc lang="de">Hier können die Zuschauer die beeindruckendsten Tore der höchsten polnischen Liga nochmals sehen. Alle Tore werden von renommierten Fußball-Experten kommentiert. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/8a/4b/df/69c193ecf8d1137692df4b8a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202104500 +0000" stop="20261202111500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Portugal! Alle Tore</title>
+    <sub-title lang="de">Highlights Primeira Liga (12. Spieltag)</sub-title>
+    <desc lang="de">Die Sendung informiert über die Highlights und alle Tore in den aktuellen Spielen im portugiesischen Fußball. Die Erste Liga bietet unterhaltsame Spiele auf allerhöchstem Niveau. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/01/f3/a0/69a72603f8d1137692a0f301.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202111500 +0000" stop="20261202131500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">12. Spieltag: Everton FC – Liverpool FC</sub-title>
+    <desc lang="de">Die Premier League ist die höchste Spielklasse im englischen Fußball und gibt auch international momentan den Ton an. In jeder Saison spielen 20 Vereine zwischen August und Mai um den Titel. Die Rekordmeister sind Manchester United und FC Liverpool mit jeweils 20 Titeln. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/86/f9/10/6a578a8d37d24c784f10f986.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202131500 +0000" stop="20261202151500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Primeira Liga</title>
+    <sub-title lang="de">Benfica Lissabon – FC Famalicao (12. Spieltag)</sub-title>
+    <desc lang="de">Willkommen zur höchsten Spielklasse im portugiesischen Männerfußball. Eine Saison erstreckt sich über 34 Spieltage, wobei die Partien von Mitte August bis Ende Mai oder Anfang Juni ausgetragen werden. Ausnahmen werden gemacht, wenn eine Welt- oder Europameisterschaft stattfindet, dann endet die Spielzeit zumeist bereits im April. Dominiert wird die Liga vom FC Porto und von Benfica Lissabon. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/81/3f/60/6afeded0328b063a1f603f81.jpeg" />
+    <country lang="de">P</country>
+  </programme>
+  <programme start="20261202151500 +0000" stop="20261202154500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Portugal! Alle Tore</title>
+    <sub-title lang="de">Highlights Primeira Liga (12. Spieltag)</sub-title>
+    <desc lang="de">Die Sendung informiert über die Highlights und alle Tore in den aktuellen Spielen im portugiesischen Fußball. Die Erste Liga bietet unterhaltsame Spiele auf allerhöchstem Niveau. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/01/f3/a0/69a72603f8d1137692a0f301.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202154500 +0000" stop="20261202170000 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Copa Libertadores</title>
+    <sub-title lang="de">Palmeiras (BRA) – Estudiantes (ARG) (Finale)</sub-title>
+    <desc lang="de">Was für Europa die Champions League ist, firmiert in Südamerika unter dem Namen Copa Libertadores. 47 Mannschaften kämpfen um die Krone des wichtigsten Wettbewerbs im Vereinsfußball des Kontinents. Aktueller Titelträger ist der Club Atlético River Plate aus Argentinien, der den Pokal durch ein 3:1 im Superclásico gegen die Boca Juniors – ebenfalls aus Argentinien – gewinnen konnte. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/6d/e3/1f/6ab5d45e207c32108a1fe36d.jpeg" />
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202174500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore! Das internationale Fussballmagazin</title>
+    <sub-title lang="de">Tore und Ergebnisse international</sub-title>
+    <desc lang="de">Fußball aus der ganzen Welt mit allen Höhepunkten aus den internationalen Top-Ligen. In dem 45-minütigen Fußballmagazin werden die spektakulärsten und wichtigsten Szenen aus der niederländischen Eredivisie, der portugiesischen Liga NOS, der australischen Hyundai A-League, der japanischen J. League sowie die Copa Libertadores, Copa Sudamericana und die Copa do Brasil aus Südamerika. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/95/cb/1b/6ab3f81f207c32108a1bcb95.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202174500 +0000" stop="20261202181500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Australien! Alle Tore</title>
+    <sub-title lang="de">Highlights A-League (6. Spieltag)</sub-title>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/c8/65/eb/6a9a7fcd207c32108aeb65c8.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202181500 +0000" stop="20261202184000 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Saudi-Arabien! Alle Tore</title>
+    <sub-title lang="de">Highlights Saudi Pro League (13. Spieltag)</sub-title>
+    <desc lang="de">Das Magazin konzentriert sich auf den Fußball in Saudi-Arabien. Es bietet eine umfassende Berichterstattung über die nationale Liga, wichtige Spiele und Spieler sowie Entwicklungen im saudischen Fußball insgesamt. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/40/18/c7/6a88bcee207c32108ac71840.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202184000 +0000" stop="20261202191000 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Argentinien! Alle Tore</title>
+    <sub-title lang="de">Highlights Liga Profesional Clausura (Viertelfinale)</sub-title>
+    <desc lang="de">Fußball aus der ganzen Welt mit allen Höhepunkten aus den internationalen Top-Ligen. In dieser Ausgebe von "scooore" werden die spektakulärsten und wichtigsten Szenen aus der höchsten Argentinischen Fußball-Liga gezeigt. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/94/f1/a0/69a725fff8d1137692a0f194.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202191000 +0000" stop="20261202194000 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Schottland! Alle Tore</title>
+    <sub-title lang="de">Highlights Scottish Premiership (15. Spieltag)</sub-title>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/fb/ec/43/6a70cd6c37d24c784f43ecfb.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202194000 +0000" stop="20261202215500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Scottish Premiership</title>
+    <sub-title lang="de">FC Dundee – Celtic Glasgow (16. Spieltag)</sub-title>
+    <desc lang="de">Die Scottish Premiership ist seit 2013 die höchste Fußballliga in Schottland und gehört zur Scottish Professional Football League. 2013 wurde sie als Nachfolger für die Scottish Premier League gegründet.  (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/b8/a5/11/6aafbc5e207c32108a11a5b8.jpeg" />
+  </programme>
+  <programme start="20261202215500 +0000" stop="20261202235500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">Fußball: Eredivisie</title>
+    <sub-title lang="de">Feyenoord Rotterdam – Ajax Amsterdam (14. Spieltag)</sub-title>
+    <desc lang="de">In der höchsten Spielklasse des niederländischen Fußballs treten derzeit 18 Mannschaften an 34 Spieltagen gegeneinander an. Dabei wird die "Eredivisie" von den Vereinen Ajax Amsterdam, dem PSV Eindhoven und Feyenoord Rotterdam dominiert. In den letzten Jahren konnten jedoch auch der AZ Alkmaar (in der Saison 2008/09) und Twente Enschede (in der Saison 2009/10) Meisterschaften feiern. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/8d/01/40/6af072ed328b063a1f40018d.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261202235500 +0000" stop="20261203002500 +0000" channel="sportdigital.Fussball.de">
+    <title lang="de">scooore Niederlande! Alle Tore</title>
+    <sub-title lang="de">Highlights Eredivisie (14. Spieltag)</sub-title>
+    <desc lang="de">Vorhang auf für das Oberhaus des niederländischen Fußballs: Die Eredivisie hat auch in Deutschland viele Fans. In dieser Sendung werden die Höhepunkte der aktuellen Spieltage zusammengefasst und kompakt präsentiert. Es gibt zu jedem Spiel einen Zusammenschnitt mit den entscheidenden oder umstrittenen Szenen. Diverse Interviews mit Spielern und Trainern runden das Format ab. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/c8/65/eb/6a9a7fcd207c32108aeb65c8.jpeg" />
+    <country lang="de">D</country>
   </programme>
   <programme start="20261129020500 +0000" stop="20261129040500 +0000" channel="Sky.Sport.Bundesliga.de">
     <title lang="de">Fußball: Bundesliga</title>
@@ -135917,23 +136041,197 @@
     <category lang="de">Fußballmagazin</category>
     <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
   </programme>
-  <programme start="20261129013000 +0000" stop="20261129020000 +0000" channel="Sky.Sport.Premier.League.de">
-    <title lang="de">Fußball: England, Premier League</title>
-    <sub-title lang="de">Club 100: Ryan Giggs</sub-title>
-    <desc lang="de">Dieser exklusive Klub steht für Tore, Tore, Tore: Club 100 beleuchtet die besten Angreifer der Premier League, die bereits 100 oder mehr Tore auf dem Konto haben. (Senderinfo).</desc>
-    <date>2013</date>
+  <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">90in30: VFB – SGE, 11. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
     <category lang="de">Fußballmagazin</category>
     <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
-    <country lang="de">GB</country>
   </programme>
-  <programme start="20261129020000 +0000" stop="20261129030000 +0000" channel="Sky.Sport.Premier.League.de">
-    <title lang="de">Yaya Toure</title>
-    <sub-title lang="de">Thomas Hitzlsperger</sub-title>
-    <desc lang="de">Wie sieht die perfekte Elf der Premier League aus? In "1 to 11" stellen Legenden der Premier League und aktuelle Topspieler der Liga ihre persönliche Traumelf auf. Diesmal mit Thomas Hitzlsperger. (Senderinfo).</desc>
-    <date>2025</date>
-    <category lang="de">Fußball</category>
+  <programme start="20261202043000 +0000" stop="20261202044500 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Torparade 13. Spieltag</sub-title>
+    <desc lang="de">Die 2. Fußball-Bundesliga ist nach der -Bundesliga die höchste Spielklasse im deutschen Männerfußball. Im heutigen fußballerischen Volksmund bezeichnet man sie auch als „Unterhaus“, während die 1. Liga „Oberhaus“ genannt wird. Etabliert wurde die 2. Bundesliga 1974, elf Jahre nach der Gründung ihrer großen Schwester. So sollte die wirtschaftliche Kluft von Profi- und Amateurbereich überwunden werden, die zwischen der Bundesliga und den bis dahin als zweite Liga fungierenden fünf Regionalligen entstanden war.\n \nAn 34 Spieltagen wird um den Aufstieg bzw. Abstieg gespielt; der Meister sowie der Vize-Meister steigen automatisch in die 1. Liga auf, während sich der Drittplatzierte in zwei Relegationsspielen (Hin- und Rückspiel) mit dem 16. der 1. Bundesliga um den Aufstieg bzw. – aus Sicht des Erstligisten – Verbleib duellieren muss.\n \nAnders als im Oberhaus, wo Bayern München mit 32 Titeln seit der Liga-Gründung 1963/64 den unangefochtenen Rekordmeister markiert, gibt es im Unterhaus fünf Co-Rekordmeister. Diese sind der FC Nürnberg, der SC Freiburg, der FC Köln, Arminia Bielefeld und der VfL Bochum, alle mit je vier Titeln.</desc>
+    <category lang="de">2. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202044500 +0000" stop="20261202050000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">Torparade 11. Spieltag</sub-title>
+    <desc lang="de">Tore, Tore und nochmals Tore: Sky zeigt dir die Treffer des Spieltags. (Senderinfo).</desc>
+    <category lang="de">1. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/17/c9/35/60dab9508189657f8135c917.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">90in30: OSN – H96, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der 2. Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
     <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
-    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202060000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">90in30: VFB – SGE, 11. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">1. FC Köln – SV Elversberg, 11. Spieltag</sub-title>
+    <desc lang="de">Ein Remis, das Mut macht: Die Kölner erkämpften sich in München ein 1:1, mit dem kaum einer gerechnet hat. Zu Hause gegen Elversberg soll ein Sieg her. (Senderinfo).</desc>
+    <category lang="de">1. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/17/c9/35/60dab9508189657f8135c917.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202083000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Meine Geschichte</title>
+    <desc lang="de">Ehrlich, privat und hautnah wie nie: Riccardo Basile besucht prominente Persönlichkeiten aus der Welt des Sports und spricht mit ihnen über ihr Leben und besondere Geschichten. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Porträt</category>
+    <icon src="http://img.tvspielfilm.de/07/41/4a/6177d8ef8189652ccb4a4107.jpeg" />
+  </programme>
+  <programme start="20261202083000 +0000" stop="20261202103000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">VfL Bochum – SV Darmstadt 98, 13. Spieltag</sub-title>
+    <desc lang="de">Die 2. Fußball-Bundesliga ist nach der -Bundesliga die höchste Spielklasse im deutschen Männerfußball. Im heutigen fußballerischen Volksmund bezeichnet man sie auch als „Unterhaus“, während die 1. Liga „Oberhaus“ genannt wird. Etabliert wurde die 2. Bundesliga 1974, elf Jahre nach der Gründung ihrer großen Schwester. So sollte die wirtschaftliche Kluft von Profi- und Amateurbereich überwunden werden, die zwischen der Bundesliga und den bis dahin als zweite Liga fungierenden fünf Regionalligen entstanden war.\n \nAn 34 Spieltagen wird um den Aufstieg bzw. Abstieg gespielt; der Meister sowie der Vize-Meister steigen automatisch in die 1. Liga auf, während sich der Drittplatzierte in zwei Relegationsspielen (Hin- und Rückspiel) mit dem 16. der 1. Bundesliga um den Aufstieg bzw. – aus Sicht des Erstligisten – Verbleib duellieren muss.\n \nAnders als im Oberhaus, wo Bayern München mit 32 Titeln seit der Liga-Gründung 1963/64 den unangefochtenen Rekordmeister markiert, gibt es im Unterhaus fünf Co-Rekordmeister. Diese sind der FC Nürnberg, der SC Freiburg, der FC Köln, Arminia Bielefeld und der VfL Bochum, alle mit je vier Titeln.</desc>
+    <category lang="de">2. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202104500 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">Dein Spieltags-Sprint (11)</sub-title>
+    <desc lang="de">Der Spieltags-Sprint: Alles Wissenswerte zum vergangenen Spieltag in kompakten 15 Minuten. (Senderinfo).</desc>
+    <category lang="de">1. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/17/c9/35/60dab9508189657f8135c917.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202104500 +0000" stop="20261202110000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dein Spieltags-Sprint (13)</sub-title>
+    <desc lang="de">Die 2. Fußball-Bundesliga ist nach der -Bundesliga die höchste Spielklasse im deutschen Männerfußball. Im heutigen fußballerischen Volksmund bezeichnet man sie auch als „Unterhaus“, während die 1. Liga „Oberhaus“ genannt wird. Etabliert wurde die 2. Bundesliga 1974, elf Jahre nach der Gründung ihrer großen Schwester. So sollte die wirtschaftliche Kluft von Profi- und Amateurbereich überwunden werden, die zwischen der Bundesliga und den bis dahin als zweite Liga fungierenden fünf Regionalligen entstanden war.\n \nAn 34 Spieltagen wird um den Aufstieg bzw. Abstieg gespielt; der Meister sowie der Vize-Meister steigen automatisch in die 1. Liga auf, während sich der Drittplatzierte in zwei Relegationsspielen (Hin- und Rückspiel) mit dem 16. der 1. Bundesliga um den Aufstieg bzw. – aus Sicht des Erstligisten – Verbleib duellieren muss.\n \nAnders als im Oberhaus, wo Bayern München mit 32 Titeln seit der Liga-Gründung 1963/64 den unangefochtenen Rekordmeister markiert, gibt es im Unterhaus fünf Co-Rekordmeister. Diese sind der FC Nürnberg, der SC Freiburg, der FC Köln, Arminia Bielefeld und der VfL Bochum, alle mit je vier Titeln.</desc>
+    <category lang="de">2. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202130000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">1. FC Magdeburg – Energie Cottbus, 13. Spieltag</sub-title>
+    <desc lang="de">Die 2. Fußball-Bundesliga ist nach der -Bundesliga die höchste Spielklasse im deutschen Männerfußball. Im heutigen fußballerischen Volksmund bezeichnet man sie auch als „Unterhaus“, während die 1. Liga „Oberhaus“ genannt wird. Etabliert wurde die 2. Bundesliga 1974, elf Jahre nach der Gründung ihrer großen Schwester. So sollte die wirtschaftliche Kluft von Profi- und Amateurbereich überwunden werden, die zwischen der Bundesliga und den bis dahin als zweite Liga fungierenden fünf Regionalligen entstanden war.\n \nAn 34 Spieltagen wird um den Aufstieg bzw. Abstieg gespielt; der Meister sowie der Vize-Meister steigen automatisch in die 1. Liga auf, während sich der Drittplatzierte in zwei Relegationsspielen (Hin- und Rückspiel) mit dem 16. der 1. Bundesliga um den Aufstieg bzw. – aus Sicht des Erstligisten – Verbleib duellieren muss.\n \nAnders als im Oberhaus, wo Bayern München mit 32 Titeln seit der Liga-Gründung 1963/64 den unangefochtenen Rekordmeister markiert, gibt es im Unterhaus fünf Co-Rekordmeister. Diese sind der FC Nürnberg, der SC Freiburg, der FC Köln, Arminia Bielefeld und der VfL Bochum, alle mit je vier Titeln.</desc>
+    <category lang="de">2. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga Kompakt</title>
+    <sub-title lang="de">11. Spieltag</sub-title>
+    <desc lang="de">Der 11. Spieltag mit Hamburger SV – FC Bayern München, 1. FSV Mainz 05 – 1. FC Union Berlin, 1. FC Köln – SV Elversberg, SC Paderborn 07 – FC Schalke 04, VfB Stuttgart – Eintracht Frankfurt, Werder Bremen – Borussia Mönchengladbach, SC Freiburg – RB Leipzig, 1899 Hoffenheim – FC Augsburg und Borussia Dortmund – Bayer Leverkusen. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dynamo Dresden – FC St. Pauli, 13. Spieltag</sub-title>
+    <desc lang="de">Die 2. Fußball-Bundesliga ist nach der -Bundesliga die höchste Spielklasse im deutschen Männerfußball. Im heutigen fußballerischen Volksmund bezeichnet man sie auch als „Unterhaus“, während die 1. Liga „Oberhaus“ genannt wird. Etabliert wurde die 2. Bundesliga 1974, elf Jahre nach der Gründung ihrer großen Schwester. So sollte die wirtschaftliche Kluft von Profi- und Amateurbereich überwunden werden, die zwischen der Bundesliga und den bis dahin als zweite Liga fungierenden fünf Regionalligen entstanden war.\n \nAn 34 Spieltagen wird um den Aufstieg bzw. Abstieg gespielt; der Meister sowie der Vize-Meister steigen automatisch in die 1. Liga auf, während sich der Drittplatzierte in zwei Relegationsspielen (Hin- und Rückspiel) mit dem 16. der 1. Bundesliga um den Aufstieg bzw. – aus Sicht des Erstligisten – Verbleib duellieren muss.\n \nAnders als im Oberhaus, wo Bayern München mit 32 Titeln seit der Liga-Gründung 1963/64 den unangefochtenen Rekordmeister markiert, gibt es im Unterhaus fünf Co-Rekordmeister. Diese sind der FC Nürnberg, der SC Freiburg, der FC Köln, Arminia Bielefeld und der VfL Bochum, alle mit je vier Titeln.</desc>
+    <category lang="de">2. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">90in30: OSN – H96, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der 2. Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 3. Liga</title>
+    <sub-title lang="de">Alle Spiele, alle Tore, 15. Spieltag komplett</sub-title>
+    <desc lang="de">Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">3. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/db/67/8a/54544a19e4b0840f008a67db.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dein Zweitligatalk – HvK &amp; Tusche</sub-title>
+    <desc lang="de">Dein Talk zum anstehenden Spieltag in der 2. Bundesliga. Sky Moderator Hartmut von Kameke und Experte Torsten Mattuschka blicken auf die wichtigen Fragen des kommenden Spieltags. (Senderinfo).</desc>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">Glanzparade – Die Show mit Buschmann, Fuss und Wagner</sub-title>
+    <desc lang="de">Tolle Stories, klare Meinungen und viel Leidenschaft für den Fußball: In "Glanzparade – die Show mit Buschmann, Fuss und Wagner" sprechen die Sky Kommentatoren über alles, was Fußballfans bewegt. (Senderinfo).</desc>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga Kompakt</title>
+    <sub-title lang="de">11. Spieltag</sub-title>
+    <desc lang="de">Der 11. Spieltag mit Hamburger SV – FC Bayern München, 1. FSV Mainz 05 – 1. FC Union Berlin, 1. FC Köln – SV Elversberg, SC Paderborn 07 – FC Schalke 04, VfB Stuttgart – Eintracht Frankfurt, Werder Bremen – Borussia Mönchengladbach, SC Freiburg – RB Leipzig, 1899 Hoffenheim – FC Augsburg und Borussia Dortmund – Bayer Leverkusen. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202203000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dein Zweitligatalk – HvK &amp; Tusche</sub-title>
+    <desc lang="de">Dein Talk zum anstehenden Spieltag in der 2. Bundesliga. Sky Moderator Hartmut von Kameke und Experte Torsten Mattuschka blicken auf die wichtigen Fragen des kommenden Spieltags. (Senderinfo).</desc>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202210000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">90in30: VFB – SGE, 11. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202224000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: Bundesliga</title>
+    <sub-title lang="de">Klassiker der Woche: Eintracht Frankfurt – Werder Bremen (2014/15)</sub-title>
+    <desc lang="de">Was für ein denkwürdiges Duell! Egal ob Torfestival, hitziges Derby oder Spitzenspiel – Im "Klassiker der Woche" lässt Sky legendäre Matches aus der Bundesliga wiederaufleben. (Senderinfo).</desc>
+    <category lang="de">1. Bundesliga</category>
+    <icon src="http://img.tvspielfilm.de/17/c9/35/60dab9508189657f8135c917.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202224000 +0000" stop="20261202230000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Bundesliga Collection</title>
+    <sub-title lang="de">Die schönsten Tore: Eintracht Frankfurt</sub-title>
+    <desc lang="de">Die Top 11 der Dekade, die schönsten Tore, die spannendsten Saison-Finals: Mit der Bundesliga Collection erlebst du historische Momente und emotionale Geschichten aus über 50 Jahren Bundesliga. (Senderinfo).</desc>
+    <category lang="de">Fußballdoku</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dein Zweitligatalk – HvK &amp; Tusche</sub-title>
+    <desc lang="de">Dein Talk zum anstehenden Spieltag in der 2. Bundesliga. Sky Moderator Hartmut von Kameke und Experte Torsten Mattuschka blicken auf die wichtigen Fragen des kommenden Spieltags. (Senderinfo).</desc>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="Sky.Sport.Bundesliga.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">90in30: OSN – H96, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der 2. Bundesliga in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
   </programme>
   <programme start="20261129030000 +0000" stop="20261129050000 +0000" channel="Sky.Sport.Premier.League.de">
     <title lang="de">Fußball: Premier League</title>
@@ -136832,13 +137130,254 @@
     <category lang="de">Fußball</category>
     <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
   </programme>
-  <programme start="20261129010000 +0000" stop="20261129030000 +0000" channel="Sky.Sport.Top.Event.de">
-    <title lang="de">Eishockey: NHL</title>
-    <sub-title lang="de">Calgary Flames @ New York Rangers</sub-title>
-    <desc lang="de">Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <category lang="de">Eishockey</category>
-    <icon src="http://img.tvspielfilm.de/be/ef/1c/5633b309ea60e556a31cefbe.jpeg" />
-    <country lang="de">USA</country>
+  <programme start="20261202041500 +0000" stop="20261202050000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Yaya Toure</title>
+    <sub-title lang="de">Yaya Toure</sub-title>
+    <desc lang="de">Wie sieht die perfekte Elf der Premier League aus? In "1 to 11" stellen Legenden der Premier League und aktuelle Topspieler der Liga ihre persönliche Traumelf auf. Diesmal mit Yaya Toure. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202070000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Coventry City – Ipswich Town, 13. Spieltag</sub-title>
+    <desc lang="de">Duell der Aufsteiger: Coventry und Ipswich trafen zuletzt in der Championship aufeinander. Damals jubelten die "Tractor Boys". Wer siegt dieses Mal? (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (Soaring Seagulls)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202073000 +0000" stop="20261202080000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (Norwich – The Nearly Men)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Coventry City – Ipswich Town, 13. Spieltag</sub-title>
+    <desc lang="de">Duell der Aufsteiger: Coventry und Ipswich trafen zuletzt in der Championship aufeinander. Damals jubelten die "Tractor Boys". Wer siegt dieses Mal? (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Peter Schmeichel</title>
+    <sub-title lang="de">Peter Schmeichel</sub-title>
+    <desc lang="de">Peter Schmeichel ist eine echte Legende bei Manchester United und in der Premier League. "Rewind" blickt auf die großartige Karriere des dänischen Torhüters. (Senderinfo).</desc>
+    <credits>
+      <director>Owen Davies</director>
+      <actor role="Self">Eric Cantona</actor>
+      <actor role="Self">Alex Ferguson</actor>
+      <actor role="Self">Gary Neville</actor>
+      <actor role="Self">Peter Schmeichel</actor>
+      <producer>Victoria Wood</producer>
+      <producer>Simon Lazenby</producer>
+      <producer>Owen Davies</producer>
+      <producer>Oli Harbottle</producer>
+      <producer>Fredrik Ljungberg</producer>
+    </credits>
+    <date>2025</date>
+    <category lang="de">Dokumentarfilm</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (Granit Xhaka)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202113000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">90in30: COV – IPS, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202113000 +0000" stop="20261202123000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Michael Owen</title>
+    <sub-title lang="de">Kevin Keegan</sub-title>
+    <desc lang="de">Sie waren bärenstarke Torhüter, knallharte Verteidiger, eiskalte Torjäger und gelten als Legenden der Premier League. "Moments" schaut auf die besten Aktionen dieser Superstars. (Senderinfo).</desc>
+    <category lang="de">Fußballerporträt</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">Club 100: Michael Owen</sub-title>
+    <desc lang="de">Dieser exklusive Klub steht für Tore, Tore, Tore: Club 100 beleuchtet die besten Angreifer der Premier League, die bereits 100 oder mehr Tore auf dem Konto haben. (Senderinfo).</desc>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">90in30: COV – IPS, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Les Ferdinand (Newcastle 1995/96)</title>
+    <sub-title lang="de">Les Ferdinand (Newcastle 1995/96)</sub-title>
+    <desc lang="de">Les Ferdinand ließ die Fans von Newcastle United regelmäßig jubeln. "Rewind" blickt auf die besten Szenen des englischen Offensiv-Akteurs. (Senderinfo).</desc>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">90in30: COV – IPS, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (Arteta's Arsenal)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (The Evolution of Goakeepers)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">Club 100: Thierry Henry</sub-title>
+    <desc lang="de">Dieser exklusive Klub steht für Tore, Tore, Tore: Club 100 beleuchtet die besten Angreifer der Premier League, die bereits 100 oder mehr Tore auf dem Konto haben. (Senderinfo).</desc>
+    <date>2021</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Dietmar Hamann – My Liverpool Years</title>
+    <sub-title lang="de">Dietmar Hamann – My Liverpool Years</sub-title>
+    <desc lang="de">Sky Experte Didi Hamann hat jahrelang für den FC Liverpool gespielt und große Erfolge gefeiert. Der ehemalige Mittelfeldspieler blickt auf seine Jahre an der Anfield Road zurück. (Senderinfo).</desc>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Michael Owen</title>
+    <sub-title lang="de">Thierry Henry's Top 10</sub-title>
+    <category lang="de">Fußballerporträt</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202173000 +0000" stop="20261202175000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Best Freekicks</sub-title>
+    <desc lang="de">Ansatzlos in den Winkel gesetzt: Best Free Kicks zeigt die besten und schönsten Freistoßtore in der Geschichte der Premier League. (Senderinfo).</desc>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202175000 +0000" stop="20261202182000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">90in30: COV – IPS, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202182000 +0000" stop="20261202185000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">PL Stories (Granit Xhaka)</sub-title>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202185000 +0000" stop="20261202192000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">90in30: COV – IPS, 13. Spieltag</sub-title>
+    <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußballmagazin</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+  </programme>
+  <programme start="20261202192000 +0000" stop="20261202221500 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Goal Rush, Premier League Konferenz, 13. Spieltag</sub-title>
+    <desc lang="de">Die Premier League in der XXL-Konferenz: Goal Rush begleitet alle 8 Spiele über zwei Anstoßzeiten. Im Fokus: Liverpool vs. Sunderland und Newcastle United vs. ManUnited. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202221500 +0000" stop="20261202224500 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: England, Premier League</title>
+    <sub-title lang="de">The Big Inteview (Alan Shearer)</sub-title>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202224500 +0000" stop="20261202231500 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Premier League Stories</title>
+    <sub-title lang="de">PL Stories (Park Ji-Sung)</sub-title>
+    <desc lang="de">"PL Stories" stellt die Persönlichkeiten vor, die die Premier League Geschichte geprägt haben. (Senderinfo).</desc>
+    <credits>
+      <producer>Mike Rodgers</producer>
+    </credits>
+    <category lang="de">Fußballdokureihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261202231500 +0000" stop="20261202233000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Goal of the Season Winners</sub-title>
+    <desc lang="de">Tore, Tore, Tore: Auch in der Saison 2025/26 gab es in der Premier League einige ansehliche Treffer. Der Blick auf die schönsten Tore der vergangenen Spielzeit. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203013000 +0000" channel="Sky.Sport.Premier.League.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">FC Chelsea – Crystal Palace, 13. Spieltag</sub-title>
+    <desc lang="de">Derbytime: Der FC Chelsea empfängt Stadtrivalen Crystal Palace. Die "Eagles" sind derzeit im Keller. Werden sie trotzdem zum Stolperstein für Chelsea? (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
   </programme>
   <programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="Sky.Sport.Top.Event.de">
     <title lang="de">Eishockey: NHL</title>
@@ -137251,6 +137790,90 @@
     <icon src="http://img.tvspielfilm.de/6b/de/6b/548a2d0de4b0c014706bde6b.jpeg" />
     <country lang="de">USA</country>
   </programme>
+  <programme start="20261202040000 +0000" stop="20261202070000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Basketball: NBA</title>
+    <sub-title lang="de">Minnesota Timberwolves @ Portland Trail Blazers</sub-title>
+    <desc lang="de">Die NBA (National Basketball Association) ist die höchste professionelle Basketballliga in Nordamerika und gilt als die beste der Welt. Sie wurde 1946 gegründet (damals als BAA – Basketball Association of America) und trägt seit 1949 nach der Fusion mit der NBL (National Basketball League) ihren heutigen Namen. \n\nDie Liga besteht aus 30 Teams, die in zwei Conferences unterteilt sind; die Eastern Conference und die Western Conference. Eine Saison besteht aus einer Regular Season (82 Spiele pro Team), den Playoffs, die Mitte April starten, und den NBA Finals, in denen im Juni der Meister gekürt wird.</desc>
+    <date>2026</date>
+    <category lang="de">Basketball</category>
+    <icon src="http://img.tvspielfilm.de/6b/de/6b/548a2d0de4b0c014706bde6b.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202090000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: DFB-Pokal</title>
+    <sub-title lang="de">FC Bayern München – Hertha BSC, Achtelfinale</sub-title>
+    <desc lang="de">Pflichtsieg? Nach dem 6:1 gegen Magdeburg wartet mit Hertha BSC der nächste Zweitligist auf die Bayern. Wird der Rekordmeister seiner Favoritenrolle gerecht? (Senderinfo).</desc>
+    <category lang="de">DFB-Pokal</category>
+    <icon src="http://img.tvspielfilm.de/7d/ce/6b/548a252ae4b0c014706bce7d.jpeg" />
+  </programme>
+  <programme start="20261202090000 +0000" stop="20261202110000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: Premier League</title>
+    <sub-title lang="de">Coventry City – Ipswich Town, 13. Spieltag</sub-title>
+    <desc lang="de">Duell der Aufsteiger: Coventry und Ipswich trafen zuletzt in der Championship aufeinander. Damals jubelten die "Tractor Boys". Wer siegt dieses Mal? (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Fußball</category>
+    <icon src="http://img.tvspielfilm.de/07/1a/4b/5460e172e4b08cb8014b1a07.jpeg" />
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202130000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Eishockey: NHL</title>
+    <sub-title lang="de">Buffalo Sabres @ Edmonton Oilers</sub-title>
+    <desc lang="de">Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <category lang="de">Eishockey</category>
+    <icon src="http://img.tvspielfilm.de/be/ef/1c/5633b309ea60e556a31cefbe.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202153000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Basketball: NBA</title>
+    <sub-title lang="de">New York Knicks @ Chicago Bulls</sub-title>
+    <desc lang="de">Die ersten beiden Duelle in dieser Saison konnte der amtierende Champion aus New York für sich entscheiden. Ende Oktober siegten sie in Chicago 133:127, Anfang November im Madison Square Garden war die Angelegenheit deutlicher: 135:105.</desc>
+    <date>2026</date>
+    <category lang="de">Basketball</category>
+    <icon src="http://img.tvspielfilm.de/6b/de/6b/548a2d0de4b0c014706bde6b.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261202153000 +0000" stop="20261202163000 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: DFB-Pokal</title>
+    <sub-title lang="de">Alle Spiele, alle Tore: Achtelfinale, Dienstag</sub-title>
+    <desc lang="de">Das Achtelfinale mit VfB Stuttgart – Dynamo Dresden, Holstein Kiel – 1. FC Köln, FC Bayern München – Hertha BSC und Borussia Mönchengladbach – SV Darmstadt 98. (Senderinfo).</desc>
+    <category lang="de">DFB-Pokal</category>
+    <icon src="http://img.tvspielfilm.de/7d/ce/6b/548a252ae4b0c014706bce7d.jpeg" />
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202214500 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: DFB-Pokal</title>
+    <sub-title lang="de">Mittwochs-Konferenz, Achtelfinale</sub-title>
+    <desc lang="de">Konferenz. Ab 20.45 Uhr u. a.: Eintracht Frankfurt — Borussia Dortmund Zum siebten Mal gibt es dieses Duell im Pokal, wobei sich zuletzt viermal die Borussia durchsetzte. So auch in der vergangenen Saison, als beim Stand von 1:1 erst das Elfmeterschießen die Entscheidung brachte. Zuvor hatte Ansgar Knauff die Hessen in Führung geschossen. Der 24-jährige Flügelstürmer war einst beim BVB ausgebildet worden, wo er auf neun Bundesligaeinsätze kam und mit der zweiten Mannschaft den Drittliga-Aufstieg feierte.</desc>
+    <category lang="de">DFB-Pokal</category>
+    <icon src="http://img.tvspielfilm.de/7d/ce/6b/548a252ae4b0c014706bce7d.jpeg" />
+  </programme>
+  <programme start="20261202214500 +0000" stop="20261202224500 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: DFB-Pokal</title>
+    <sub-title lang="de">Alle Spiele, alle Tore: Achtelfinale, Mittwoch</sub-title>
+    <desc lang="de">Die Achtelfinale mit Bayer Leverkusen – RB Leipzig, 1. FC Kaiserslautern – SC Freiburg, Eintracht Frankfurt – Borussia Dortmund und VfL Bochum – FC Augsburg. (Senderinfo).</desc>
+    <category lang="de">DFB-Pokal</category>
+    <icon src="http://img.tvspielfilm.de/7d/ce/6b/548a252ae4b0c014706bce7d.jpeg" />
+  </programme>
+  <programme start="20261202224500 +0000" stop="20261202231500 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball</title>
+    <sub-title lang="de">scooore Portugal! Alle Tore</sub-title>
+    <desc lang="de">Highlights aus der Primeira Liga: Portugals Fußball ist schnell und technisch hochwertig. Dazu bietet der Titelkampf zwischen dem FC Porto, Benfica Lissabon und Sporting Lissabon immer Spannung pur! (Senderinfo).</desc>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+  </programme>
+  <programme start="20261202231500 +0000" stop="20261202234500 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball</title>
+    <sub-title lang="de">scooore Polen! Alle Tore</sub-title>
+    <desc lang="de">Highlights aus der Ekstraklasa: Der polnische Fußball erfreut sich einer großen Beliebtheit. In den letzten Jahren dominierte Legia Warschau. Durchbrechen Lech Posen oder Pogon Szczecin die Dominanz? (Senderinfo).</desc>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+  </programme>
+  <programme start="20261202234500 +0000" stop="20261203001500 +0000" channel="Sky.Sport.Top.Event.de">
+    <title lang="de">Fußball: 2. Bundesliga</title>
+    <sub-title lang="de">Dein Zweitligatalk – HvK &amp; Tusche</sub-title>
+    <desc lang="de">Dein Talk zum anstehenden Spieltag in der 2. Bundesliga. Sky Moderator Hartmut von Kameke und Experte Torsten Mattuschka blicken auf die wichtigen Fragen des kommenden Spieltags. (Senderinfo).</desc>
+    <category lang="de">Fußballtalk</category>
+    <icon src="http://img.tvspielfilm.de/29/24/4a/6177ce218189652ccb4a2429.jpeg" />
+    <country lang="de">D</country>
+  </programme>
   <channel id="Now.Sports.Premier.League.2.hk">
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
@@ -137263,251 +137886,6 @@
     <url>http://www.nowplayer.now.com</url>
     <display-name lang="en">Now Sports Premier League 1</display-name>
   </channel>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128080000 +0000" stop="20261128090000 +0000">
-    <title lang="en">Premier League Highlights 26/27</title>
-    <sub-title lang="en">Week 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128090000 +0000" stop="20261128110000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Nottingham Forest vs Chelsea</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128110000 +0000" stop="20261128113000 +0000">
-    <title lang="en">PL Stories 26/27</title>
-    <sub-title lang="en">MIKEL ARTETA</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128113000 +0000" stop="20261128133000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Nottingham Forest vs Chelsea</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128133000 +0000" stop="20261128140000 +0000">
-    <title lang="en">PL Stories 26/27</title>
-    <sub-title lang="en">FRANK LAMPARD</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128140000 +0000" stop="20261128141500 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 10</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128141500 +0000" stop="20261128143000 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128143000 +0000" stop="20261128170000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Manchester United vs Brentford</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128170000 +0000" stop="20261128193000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Ipswich Town vs Aston Villa</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128193000 +0000" stop="20261128194500 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 10</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128194500 +0000" stop="20261128200000 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128200000 +0000" stop="20261128203000 +0000">
-    <title lang="en">PL Stories 26/27</title>
-    <sub-title lang="en">FRANK LAMPARD</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128203000 +0000" stop="20261128223000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Nottingham Forest vs Chelsea</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128223000 +0000" stop="20261128224500 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 10</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128224500 +0000" stop="20261128230000 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128230000 +0000" stop="20261128233000 +0000">
-    <title lang="en">PL Stories 26/27</title>
-    <sub-title lang="en">FRANK LAMPARD</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128233000 +0000" stop="20261128234500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261128234500 +0000" stop="20261129000000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129000000 +0000" stop="20261129001500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129001500 +0000" stop="20261129003000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129003000 +0000" stop="20261129004500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129004500 +0000" stop="20261129010000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129010000 +0000" stop="20261129011500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129011500 +0000" stop="20261129013000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129013000 +0000" stop="20261129014500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129014500 +0000" stop="20261129020000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129020000 +0000" stop="20261129021500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129021500 +0000" stop="20261129023000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129023000 +0000" stop="20261129024500 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129024500 +0000" stop="20261129030000 +0000">
-    <title lang="en">PL Online 26/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-    <episode-num system="onscreen">E37</episode-num>
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129030000 +0000" stop="20261129050000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Leeds United vs Coventry City</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129050000 +0000" stop="20261129053000 +0000">
-    <title lang="en">PL Stories 26/27</title>
-    <sub-title lang="en">FRANK LAMPARD</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129053000 +0000" stop="20261129054500 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 10</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129054500 +0000" stop="20261129060000 +0000">
-    <title lang="en">PL Goals 26/27</title>
-    <sub-title lang="en">Week 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
-  <programme channel="Now.Sports.Premier.League.1.hk" start="20261129060000 +0000" stop="20261129080000 +0000">
-    <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Ipswich Town vs Aston Villa</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
-  </programme>
   <programme channel="Now.Sports.Premier.League.1.hk" start="20261129080000 +0000" stop="20261129100000 +0000">
     <title lang="en">Premier League 26/27</title>
     <sub-title lang="en">Manchester United vs Brentford</sub-title>
@@ -137907,42 +138285,264 @@
     <category lang="en">PL/Soccer/match</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261128080000 +0000" stop="20261128120000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201180000 +0000" stop="20261201190000 +0000">
+    <title lang="en">Premier League Highlights 26/27</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261128120000 +0000" stop="20261128145000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201190000 +0000" stop="20261201191500 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261128145000 +0000" stop="20261128170000 +0000">
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201191500 +0000" stop="20261201195000 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">FRANK LAMPARD</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201195000 +0000" stop="20261201220000 +0000">
     <title lang="en">Premier League 26/27</title>
-    <sub-title lang="en">Leeds United vs Coventry City</sub-title>
+    <sub-title lang="en">Coventry City vs Ipswich Town</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">PL/Soccer/match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261128170000 +0000" stop="20261128200000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201220000 +0000" stop="20261201221500 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261128200000 +0000" stop="20261129000000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201221500 +0000" stop="20261201223000 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261129000000 +0000" stop="20261129040000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201223000 +0000" stop="20261201230000 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">MIKEL ARTETA</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
-  <programme channel="Now.Sports.Premier.League.2.hk" start="20261129040000 +0000" stop="20261129080000 +0000">
-    <title lang="en">Stay tuned for the next broadcast</title>
-    <category lang="en">Sports Category</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201230000 +0000" stop="20261201233000 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">NEMANJA MATIC</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201233000 +0000" stop="20261201234500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261201234500 +0000" stop="20261202000000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202000000 +0000" stop="20261202001500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202001500 +0000" stop="20261202003000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202003000 +0000" stop="20261202004500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202004500 +0000" stop="20261202010000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202010000 +0000" stop="20261202011500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202011500 +0000" stop="20261202013000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202013000 +0000" stop="20261202014500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202014500 +0000" stop="20261202020000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202020000 +0000" stop="20261202021500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202021500 +0000" stop="20261202023000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202023000 +0000" stop="20261202024500 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202024500 +0000" stop="20261202030000 +0000">
+    <title lang="en">PL Online 26/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+    <episode-num system="onscreen">E39</episode-num>
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202030000 +0000" stop="20261202050000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Coventry City vs Ipswich Town</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202050000 +0000" stop="20261202051500 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202051500 +0000" stop="20261202053000 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202053000 +0000" stop="20261202060000 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">FRANK LAMPARD</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202060000 +0000" stop="20261202080000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Manchester United vs Brentford</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202080000 +0000" stop="20261202100000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Coventry City vs Ipswich Town</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202100000 +0000" stop="20261202103000 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">FRANK LAMPARD</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202103000 +0000" stop="20261202104500 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202104500 +0000" stop="20261202110000 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202110000 +0000" stop="20261202130000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Brighton &amp; Hove Albion vs Newcastle United</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202130000 +0000" stop="20261202150000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Coventry City vs Ipswich Town</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202150000 +0000" stop="20261202151500 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202151500 +0000" stop="20261202154500 +0000">
+    <title lang="en">PL Stories 26/27</title>
+    <sub-title lang="en">NEMANJA MATIC</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202154500 +0000" stop="20261202160000 +0000">
+    <title lang="en">PL Goals 26/27</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.1.hk" start="20261202160000 +0000" stop="20261202180000 +0000">
+    <title lang="en">Premier League 26/27</title>
+    <sub-title lang="en">Sunderland vs Tottenham Hotspur</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">PL/Soccer/match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch621_160_115" />
   </programme>
   <programme channel="Now.Sports.Premier.League.2.hk" start="20261129080000 +0000" stop="20261129120000 +0000">
     <title lang="en">Stay tuned for the next broadcast</title>
@@ -138034,6 +138634,36 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
   </programme>
   <programme channel="Now.Sports.Premier.League.2.hk" start="20261201160000 +0000" stop="20261201200000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261201200000 +0000" stop="20261202000000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261202000000 +0000" stop="20261202040000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261202040000 +0000" stop="20261202080000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261202080000 +0000" stop="20261202120000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261202120000 +0000" stop="20261202160000 +0000">
+    <title lang="en">Stay tuned for the next broadcast</title>
+    <category lang="en">Sports Category</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
+  </programme>
+  <programme channel="Now.Sports.Premier.League.2.hk" start="20261202160000 +0000" stop="20261202192000 +0000">
     <title lang="en">Stay tuned for the next broadcast</title>
     <category lang="en">Sports Category</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch622_160_115" />
