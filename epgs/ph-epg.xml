@@ -115,7 +115,6 @@
   <channel id="TV5.ph">
     <display-name lang="en">TV5</display-name>
     <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/07/17162248/tv5-logo-300x300.png" />
-    <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/07/17162248/tv5-logo-300x300.png" />
     <url>http://www.clickthecity.com</url>
   </channel>
   <channel id="Tap.Sports.ph">
@@ -330,67 +329,6 @@
     <title lang="en">A2Z</title>
     <desc lang="en">A2Z.</desc>
   </programme>
-  <programme start="20261204110000 +0800" stop="20261204113000 +0800" channel="ANC.ph">
-    <title lang="en">Global Us</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204113000 +0800" stop="20261204120000 +0800" channel="ANC.ph">
-    <title lang="en">Rev</title>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204130000 +0800" channel="ANC.ph">
-    <title lang="en">Dateline Philippines</title>
-  </programme>
-  <programme start="20261204130000 +0800" stop="20261204140000 +0800" channel="ANC.ph">
-    <title lang="en">24x24</title>
-  </programme>
-  <programme start="20261204140000 +0800" stop="20261204143000 +0800" channel="ANC.ph">
-    <title lang="en">In Good Shape</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204150000 +0800" channel="ANC.ph">
-    <title lang="en">Dayaw</title>
-  </programme>
-  <programme start="20261204150000 +0800" stop="20261204160000 +0800" channel="ANC.ph">
-    <title lang="en">Business Roadshow</title>
-    <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204163000 +0800" channel="ANC.ph">
-    <title lang="en">Beyond The Exchange</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204163000 +0800" stop="20261204170000 +0800" channel="ANC.ph">
-    <title lang="en">Tomorrow Today</title>
-  </programme>
-  <programme start="20261204170000 +0800" stop="20261204180000 +0800" channel="ANC.ph">
-    <title lang="en">Top Story</title>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204183000 +0800" channel="ANC.ph">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="ANC.ph">
-    <title lang="en">TV Patrol</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204203000 +0800" channel="ANC.ph">
-    <title lang="en">Business Outlook</title>
-  </programme>
-  <programme start="20261204203000 +0800" stop="20261204210000 +0800" channel="ANC.ph">
-    <title lang="en">At The Moment</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204210000 +0800" stop="20261204213000 +0800" channel="ANC.ph">
-    <title lang="en">The World Tonight</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204220000 +0800" channel="ANC.ph">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204220000 +0800" stop="20261204223000 +0800" channel="ANC.ph">
-    <title lang="en">Made in Germany</title>
-    <category lang="en">Special</category>
-  </programme>
   <programme start="20261204223000 +0800" stop="20261204230000 +0800" channel="ANC.ph">
     <title lang="en">Rev</title>
   </programme>
@@ -423,69 +361,6 @@
   <programme start="20261205033000 +0800" stop="20261205040000 +0800" channel="ANC.ph">
     <title lang="en">At The Moment</title>
     <category lang="en">News</category>
-  </programme>
-  <programme start="20261204110000 +0800" stop="20261204115500 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 1</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204115500 +0800" stop="20261204124500 +0800" channel="AXN.ph">
-    <title lang="en">FBI: International</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4</episode-num>
-  </programme>
-  <programme start="20261204124500 +0800" stop="20261204134000 +0800" channel="AXN.ph">
-    <title lang="en">NCIS: Origins</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261204134000 +0800" stop="20261204143500 +0800" channel="AXN.ph">
-    <title lang="en">Elsbeth</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261204143500 +0800" stop="20261204152500 +0800" channel="AXN.ph">
-    <title lang="en">Coroner</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261204152500 +0800" stop="20261204161500 +0800" channel="AXN.ph">
-    <title lang="en">FBI: International</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4</episode-num>
-  </programme>
-  <programme start="20261204161500 +0800" stop="20261204171000 +0800" channel="AXN.ph">
-    <title lang="en">Hudson &amp; Rex</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S6</episode-num>
-  </programme>
-  <programme start="20261204171000 +0800" stop="20261204180500 +0800" channel="AXN.ph">
-    <title lang="en">Elsbeth</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261204180500 +0800" stop="20261204190000 +0800" channel="AXN.ph">
-    <title lang="en">Hudson &amp; Rex</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S6</episode-num>
-  </programme>
-  <programme start="20261204190000 +0800" stop="20261204195500 +0800" channel="AXN.ph">
-    <title lang="en">Coroner</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261204195500 +0800" stop="20261204205000 +0800" channel="AXN.ph">
-    <title lang="en">FBI: International</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4</episode-num>
-  </programme>
-  <programme start="20261204205000 +0800" stop="20261204214500 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 1</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204214500 +0800" stop="20261204224000 +0800" channel="AXN.ph">
-    <title lang="en">NCIS: Origins</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S2</episode-num>
   </programme>
   <programme start="20261204224000 +0800" stop="20261204233500 +0800" channel="AXN.ph">
     <title lang="en">Private Eyes 2</title>
@@ -1663,146 +1538,7 @@
     <title lang="en">Bloomberg TV</title>
     <desc lang="en">Bloomberg TV.</desc>
   </programme>
-  <programme start="20261204110000 +0800" stop="20261204130000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Here Comes The Bride (2010)</title>
-    <desc lang="en">A freak accident causes five very different people to swap souls right before a big wedding. As the five try to figure things out and return to their bodies, they quickly learn to appreciate looking at life from a very different perspective.</desc>
-    <credits>
-      <director>Chris Martinez</director>
-      <actor>Angelica Panganiban</actor>
-      <actor>Eugene Domingo</actor>
-      <actor>John Lapus</actor>
-      <actor>Tuesday Vargas</actor>
-      <actor>Jaime Fabregas</actor>
-      <actor>Tom Rodriguez</actor>
-      <actor>Cherry Pie Picache</actor>
-      <actor>Cai Cortez</actor>
-      <writer>Chris Martinez</writer>
-    </credits>
-    <date>2010</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://www.clickthecity.com/movies/img/12775.jpg" />
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>4.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261204130000 +0800" stop="20261204150000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Resureksyon</title>
-    <desc lang="en">An OFW is returned to her hometown as a corpse, but then rises from the dead as something not quite human.</desc>
-    <credits>
-      <director>Alfonso Torre III</director>
-      <actor>Isabelle Daza</actor>
-      <actor>Jasmine Curtis-Smith</actor>
-      <actor>Paulo Avelino</actor>
-      <actor>Raikko Mateo</actor>
-    </credits>
-    <date>2015</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>2.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261204150000 +0800" stop="20261204160000 +0800" channel="Cinema.One.ph">
-    <title lang="en">The B Side</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204180000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Dubai</title>
-    <credits>
-      <director>Rory B. Quintos</director>
-      <actor>Aga Muhlach</actor>
-      <actor>Claudine Barretto</actor>
-      <actor>John Lloyd Cruz</actor>
-      <actor>Ana Capri</actor>
-      <actor>Dimples Romana</actor>
-      <actor>Pokwang</actor>
-      <actor>Michael de Mesa</actor>
-      <writer>Ricardo Lee</writer>
-    </credits>
-    <date>2005</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <icon src="http://www.clickthecity.com/movies/img/9261.jpg" />
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204200000 +0800" channel="Cinema.One.ph">
-    <title lang="en">DOTGA: Da One That Ghost Away</title>
-    <desc lang="en">Wanting to save the house of her beloved grandmother from being sequestered, paranormal expert  Carmel Monseratt and her “bebest” best friend Jerald “Jeje” Zee-Yan have decided to form a squad of ghost busters with their misfits buddies in order to meet both ends.</desc>
-    <credits>
-      <director>Tony Y. Reyes</director>
-      <actor>Kim Chiu</actor>
-      <actor>Ryan Bang</actor>
-      <actor>Enzo Pineda</actor>
-      <actor>Lassy Marquez</actor>
-      <actor>Pepe Herrera</actor>
-      <actor>Marissa Delgado</actor>
-      <actor>Odette Khan</actor>
-      <actor>Matet de Leon</actor>
-      <actor>Chokoleit</actor>
-      <actor>Cai Cortez</actor>
-      <actor>Maymay  Entrata</actor>
-      <actor>Melai Cantiveros</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Horror</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204220000 +0800" channel="Cinema.One.ph">
-    <title lang="en">You're Still The One</title>
-    <desc lang="en">Two people who have always been in love struggle to find the right time to finally be together, as they keep encountering each other when they're with someone else.</desc>
-    <credits>
-      <director>Chris Martinez</director>
-      <actor>Dennis Trillo</actor>
-      <actor>Maja Salvador</actor>
-      <actor>Richard Yap</actor>
-      <actor>Ellen Adarna</actor>
-    </credits>
-    <date>2015</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <icon src="http://www.clickthecity.com/movies/img/15046.jpg" />
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>1.5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261204220000 +0800" stop="20261205000000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Gagamboy</title>
-    <credits>
-      <actor>Jay Manalo</actor>
-      <actor>Long Mejia</actor>
-    </credits>
-    <date>2003</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Fantasy</category>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261205000000 +0800" stop="20261205020000 +0800" channel="Cinema.One.ph">
+  <programme start="20261204000000 +0800" stop="20261204020000 +0800" channel="Cinema.One.ph">
     <title lang="en">Dahas</title>
     <credits>
       <actor>Maricel Soriano</actor>
@@ -1814,7 +1550,7 @@
     <category lang="en">Suspense</category>
     <category lang="en">Thriller</category>
   </programme>
-  <programme start="20261205020000 +0800" stop="20261205040000 +0800" channel="Cinema.One.ph">
+  <programme start="20261204020000 +0800" stop="20261204040000 +0800" channel="Cinema.One.ph">
     <title lang="en">Virgin People</title>
     <desc lang="en">Three sisters live in a paradise where men are metaphorically and literally serpents of temptation.</desc>
     <credits>
@@ -1828,62 +1564,6 @@
     <rating system="MTRCB">
       <value>R-18</value>
     </rating>
-  </programme>
-  <programme start="20261204103000 +0800" stop="20261204112500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Cold Case Files: DNA Speaks</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204112500 +0800" stop="20261204122000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Accused: Guilty Or Innocent? S7</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204122000 +0800" stop="20261204131500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Interrogation Raw S2</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204131500 +0800" stop="20261204141000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Hoarders S14</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204141000 +0800" stop="20261204150500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Cold Case Files: DNA Speaks</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204150500 +0800" stop="20261204160000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Accused: Guilty Or Innocent? S5</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204165500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Hoarders S14</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204165500 +0800" stop="20261204174500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Taking The Stand S2</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204174500 +0800" stop="20261204183500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Undercover: Caught On Tape</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204183500 +0800" stop="20261204192500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Ozark Law</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204192500 +0800" stop="20261204201500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Court Cam S6</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204201500 +0800" stop="20261204210500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Alaska State Troopers S9</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204210500 +0800" stop="20261204215500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Killer Investigations</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261204215500 +0800" stop="20261204224500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">CI Asia: Missing In Bali</title>
-    <category lang="en">Documentary</category>
   </programme>
   <programme start="20261204224500 +0800" stop="20261204233500 +0800" channel="Crime.Investigation.ph">
     <title lang="en">Beyond the Headlines: The Tanya Kach Story With Elizabeth Smart</title>
@@ -1909,90 +1589,9 @@
     <title lang="en">Taking The Stand S2</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="GMA.ph">
-    <title lang="en">Tiktoclock</title>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204143000 +0800" channel="GMA.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204152000 +0800" channel="GMA.ph">
-    <title lang="en">Born To Shine</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204152000 +0800" stop="20261204160500 +0800" channel="GMA.ph">
-    <title lang="en">Delivery Boi</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204160500 +0800" stop="20261204163000 +0800" channel="GMA.ph">
-    <title lang="en">Fast Talk with Boy Abunda</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204163000 +0800" stop="20261204171000 +0800" channel="GMA.ph">
-    <title lang="en">Maria Clara At Ibarra</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Biography</category>
-  </programme>
-  <programme start="20261204171000 +0800" stop="20261204174000 +0800" channel="GMA.ph">
-    <title lang="en">Arthdal Chronicles</title>
-    <category lang="en">Fantasy</category>
-  </programme>
-  <programme start="20261204174000 +0800" stop="20261204183000 +0800" channel="GMA.ph">
-    <title lang="en">Family Feud</title>
-    <category lang="en">Game</category>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="GMA.ph">
-    <title lang="en">24 Oras</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204205000 +0800" channel="GMA.ph">
-    <title lang="en">The Master Cutter</title>
-    <category lang="en">Action/Adventure</category>
-  </programme>
-  <programme start="20261204205000 +0800" stop="20261204213500 +0800" channel="GMA.ph">
-    <title lang="en">Task Force Firewall</title>
-    <category lang="en">Action/Adventure</category>
-  </programme>
-  <programme start="20261204213500 +0800" stop="20261204222000 +0800" channel="GMA.ph">
-    <title lang="en">Pinoy Big Brother Collab Edition 3.0</title>
-    <category lang="en">Reality</category>
-  </programme>
-  <programme start="20261204222000 +0800" stop="20261204230000 +0800" channel="GMA.ph">
-    <title lang="en">Saksi</title>
-    <category lang="en">News</category>
-  </programme>
   <programme start="20261204230000 +0800" stop="20261204233000 +0800" channel="GMA.ph">
     <title lang="en">The Kinnaree Conspiracy</title>
     <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="GTV.ph">
-    <title lang="en">Balitanghali</title>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204171500 +0800" channel="GTV.ph">
-    <title lang="en">The Vice President On Trial</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204171500 +0800" stop="20261204180000 +0800" channel="GTV.ph">
-    <title lang="en">Chika Cart</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204183000 +0800" channel="GTV.ph">
-    <title lang="en">Usap-usapan: What We Know So Far</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="GTV.ph">
-    <title lang="en">24 Oras</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204205000 +0800" channel="GTV.ph">
-    <title lang="en">The Master Cutter</title>
-    <category lang="en">Action/Adventure</category>
-  </programme>
-  <programme start="20261204205000 +0800" stop="20261204223000 +0800" channel="GTV.ph">
-    <title lang="en">FPJ Sa G! Flicks</title>
-    <category lang="en">Special</category>
   </programme>
   <programme start="20261204223000 +0800" stop="20261204230500 +0800" channel="GTV.ph">
     <title lang="en">Task Force Firewall</title>
@@ -2001,68 +1600,6 @@
   <programme start="20261204230500 +0800" stop="20261204232500 +0800" channel="GTV.ph">
     <title lang="en">State Of The Nation</title>
     <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Aryana</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Teens</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204130000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Mirabella</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-  </programme>
-  <programme start="20261204130000 +0800" stop="20261204140000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Be My Lady</title>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204140000 +0800" stop="20261204143000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">May Minamahal</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204150000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Bagito</title>
-  </programme>
-  <programme start="20261204150000 +0800" stop="20261204154500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Darating Ang Umaga</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204154500 +0800" stop="20261204170000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Vietnam Rose</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204170000 +0800" stop="20261204174500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Huwag Kang Mangamba</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204174500 +0800" stop="20261204183000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">The Better Half</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204193000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Los Bastardos</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204193000 +0800" stop="20261204200000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Since I Found You</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204204500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Dream Dad</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Kids/Family</category>
-  </programme>
-  <programme start="20261204204500 +0800" stop="20261204213000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Imortal</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Horror</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204220000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">The Good Son</title>
   </programme>
   <programme start="20261204220000 +0800" stop="20261204231500 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Vietnam Rose</title>
@@ -2086,57 +1623,6 @@
   <programme start="20261205014500 +0800" stop="20261205023000 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Oki Doki Doc</title>
     <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Gandang Mornings with Ate Koring</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204143000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204151500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Mommy Guard</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204151500 +0800" stop="20261204160000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">What Lies Beneath</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204173000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Kapamilya Gold Hits</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204173000 +0800" stop="20261204174500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">TV Patrol Express</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204174500 +0800" stop="20261204183000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Minute To Win It</title>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">TV Patrol</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204204500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Sigabo</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204204500 +0800" stop="20261204213000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">The Loyalty Game: Level Up</title>
-    <category lang="en">Thriller</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204221500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Love at First Spike</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204221500 +0800" stop="20261204224500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Breeze By The Sea</title>
-    <category lang="en">Special</category>
   </programme>
   <programme start="20261204224500 +0800" stop="20261204231500 +0800" channel="Kapamilya.Channel.ph">
     <title lang="en">The World Tonight</title>
@@ -3162,70 +2648,6 @@
     <title lang="en">Moonbug</title>
     <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261204100000 +0800" stop="20261204120000 +0800" channel="Net.25.ph">
-    <title lang="en">Kada Umaga</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204123000 +0800" channel="Net.25.ph">
-    <title lang="en">Mata Ng Agila Sa Tanghali</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204123000 +0800" stop="20261204130000 +0800" channel="Net.25.ph">
-    <title lang="en">You Are My Hero</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204130000 +0800" stop="20261204133000 +0800" channel="Net.25.ph">
-    <title lang="en">A Date With The Future</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204133000 +0800" stop="20261204140000 +0800" channel="Net.25.ph">
-    <title lang="en">As Beautiful As You</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204140000 +0800" stop="20261204143000 +0800" channel="Net.25.ph">
-    <title lang="en">Best Choice Ever</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204150000 +0800" channel="Net.25.ph">
-    <title lang="en">Hi Venus</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204150000 +0800" stop="20261204163000 +0800" channel="Net.25.ph">
-    <title lang="en">Korina Interviews</title>
-    <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261204163000 +0800" stop="20261204180000 +0800" channel="Net.25.ph">
-    <title lang="en">Sa Ganang Mamamayan</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204193000 +0800" channel="Net.25.ph">
-    <title lang="en">Mata Ng Agila</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204193000 +0800" stop="20261204200000 +0800" channel="Net.25.ph">
-    <title lang="en">Wonderful Mama</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204203000 +0800" channel="Net.25.ph">
-    <title lang="en">Kimchi Family</title>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261204203000 +0800" stop="20261204210000 +0800" channel="Net.25.ph">
-    <title lang="en">My Love Madame Butterfly</title>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204210000 +0800" stop="20261204213000 +0800" channel="Net.25.ph">
-    <title lang="en">Love In Her Bag</title>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204223000 +0800" channel="Net.25.ph">
-    <title lang="en">Mata Ng Agila International</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204223000 +0800" stop="20261204230000 +0800" channel="Net.25.ph">
-    <title lang="en">Global Us</title>
-    <category lang="en">Special</category>
-  </programme>
   <programme start="20261204230000 +0800" stop="20261205000000 +0800" channel="Net.25.ph">
     <title lang="en">Open for Business</title>
   </programme>
@@ -3261,112 +2683,6 @@
   <programme start="20261205043000 +0800" stop="20261205043000 +0800" channel="Net.25.ph">
     <title lang="en">Lingap Stories</title>
     <category lang="en">Public Service</category>
-  </programme>
-  <programme start="20261204111500 +0800" stop="20261204131500 +0800" channel="PBO.ph">
-    <title lang="en">Mahal Kita Final Answer</title>
-    <credits>
-      <actor>Bong Revilla Jr.</actor>
-      <actor>Rufa Mae Quinto</actor>
-      <actor>Anne Curtis</actor>
-      <actor>Berting Labra</actor>
-    </credits>
-    <date>2002</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Romance</category>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204131500 +0800" stop="20261204151500 +0800" channel="PBO.ph">
-    <title lang="en">Filipinas</title>
-    <credits>
-      <actor>Maricel Soriano</actor>
-      <actor>Richard Gomez</actor>
-      <actor>Aiko Melendez</actor>
-      <actor>Dawn Zulueta</actor>
-      <actor>Wendell Ramos</actor>
-      <actor>Raymond Bagatsing</actor>
-      <actor>Andrea del Rosario</actor>
-      <actor>Sunshine Dizon</actor>
-      <actor>Anne Curtis</actor>
-      <actor>Sarah Geronimo</actor>
-      <actor>Armida Siguion-Reyna</actor>
-    </credits>
-    <date>2003</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261204151500 +0800" stop="20261204171500 +0800" channel="PBO.ph">
-    <title lang="en">Grepor Butch Belgica Story</title>
-    <credits>
-      <actor>Joko Diaz</actor>
-      <actor>Isabel Granada</actor>
-    </credits>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-  </programme>
-  <programme start="20261204171500 +0800" stop="20261204191500 +0800" channel="PBO.ph">
-    <title lang="en">S.O.N.S. (Sons of Nanay Sabel)</title>
-    <desc lang="en">It follows Sabel whose wedding with Prince Harry got cancelled after she was accused of being a negligent mother. To make things right, she embarks on a journey to find her estranged sons and reunite her family.</desc>
-    <credits>
-      <actor>Ai-Ai de las Alas</actor>
-      <actor>The Ex Battalion</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204191500 +0800" stop="20261204211500 +0800" channel="PBO.ph">
-    <title lang="en">A Very Special Love</title>
-    <desc lang="en">Laida Magtalas is a modern-day Belle who works hard to provide for her family while hoping that someday she will meet her prince charming and that they will live happily ever after together. That would-be prince charming is none other than \"Miggy\", the youngest member of the Montenegro clan — a well established family in the business world. Moony Laida's desire to finally meet Miggy leads her to apply as an Editorial Assistant at his newly launched men’s magazine, \"Bachelor\". In spite of the fact that a relationship with Miggy may prove to be a long shot, Laida revels working in such close proximity with the man of her dreams.</desc>
-    <credits>
-      <director>Cathy Garcia-Molina</director>
-      <actor>John Lloyd Cruz</actor>
-      <actor>Sarah Geronimo</actor>
-      <actor>Dante Rivero</actor>
-      <actor>Matet de Leon</actor>
-      <actor>Irma Adlawan</actor>
-      <actor>Al Tantay</actor>
-      <actor>Arno Morales</actor>
-      <actor>Gio Alvarez</actor>
-      <actor>Joross Gamboa</actor>
-      <actor>Rowell Santiago</actor>
-      <actor>Bing Pimentel</actor>
-      <actor>Johnny Revilla</actor>
-      <actor>Miles Ocampo</actor>
-      <actor>Andrei Garcia</actor>
-      <actor>Bernard Palanca</actor>
-      <actor>Will Devaughn</actor>
-      <actor>Kalila Aguilos</actor>
-      <actor>Paw Diaz</actor>
-      <producer>Malou N. Santos</producer>
-      <producer>Vic Del Rosario Jr.</producer>
-      <producer>Veronique del Rosario-Corpus</producer>
-    </credits>
-    <date>2008</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <icon src="http://www.clickthecity.com/movies/img/11520.jpg" />
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>2.5</value>
-    </star-rating>
   </programme>
   <programme start="20261204211500 +0800" stop="20261204231500 +0800" channel="PBO.ph">
     <title lang="en">Paano Kita Iibigin</title>
@@ -3432,49 +2748,10 @@
       <value>R</value>
     </rating>
   </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Endless Love</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204130000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Rebelde</title>
-  </programme>
-  <programme start="20261204130000 +0800" stop="20261204133000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Di Lalim, Di Lalum</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204133000 +0800" stop="20261204140000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">E Novation TV</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204140000 +0800" stop="20261204160000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Boggie</title>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204170000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">A Kiss in The Rain</title>
-  </programme>
-  <programme start="20261204170000 +0800" stop="20261204180000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Endless Love</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204200000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Kakampi (My Ally)</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204210000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Rebelde</title>
-  </programme>
-  <programme start="20261204210000 +0800" stop="20261204220000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Endless Love</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204220000 +0800" stop="20261205000000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Nektar</title>
-  </programme>
-  <programme start="20261205000000 +0800" stop="20261205020000 +0800" channel="Solar.Flix.ph">
+  <programme start="20261204000000 +0800" stop="20261204020000 +0800" channel="Solar.Flix.ph">
     <title lang="en">Itaga Mo Sa Bato</title>
   </programme>
-  <programme start="20261205020000 +0800" stop="20261205040000 +0800" channel="Solar.Flix.ph">
+  <programme start="20261204020000 +0800" stop="20261204040000 +0800" channel="Solar.Flix.ph">
     <title lang="en">Wanted G.R.O.</title>
     <date>1999</date>
     <category lang="en">Movie</category>
@@ -3482,66 +2759,6 @@
     <rating system="MTRCB">
       <value>R-18</value>
     </rating>
-  </programme>
-  <programme start="20261204110000 +0800" stop="20261204120000 +0800" channel="TV5.ph">
-    <title lang="en">Gandang Mornings with Ate Koring</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204143000 +0800" channel="TV5.ph">
-    <title lang="en">Eat Bulaga</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204151500 +0800" channel="TV5.ph">
-    <title lang="en">Mommy Guard</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204151500 +0800" stop="20261204160000 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Express PM</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204164500 +0800" channel="TV5.ph">
-    <title lang="en">Suntok Sa Buwan</title>
-  </programme>
-  <programme start="20261204164500 +0800" stop="20261204173000 +0800" channel="TV5.ph">
-    <title lang="en">Knight Rider</title>
-    <category lang="en">Action/Adventure</category>
-  </programme>
-  <programme start="20261204173000 +0800" stop="20261204180000 +0800" channel="TV5.ph">
-    <title lang="en">Felina: Prinsesa Ng Mga Pusa</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204180000 +0800" stop="20261204183000 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Pilipinas: Una Sa Lahat</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Pilipinas</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204204500 +0800" channel="TV5.ph">
-    <title lang="en">Sigabo</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204204500 +0800" stop="20261204213000 +0800" channel="TV5.ph">
-    <title lang="en">The Loyalty Game: Level Up</title>
-    <category lang="en">Thriller</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204221500 +0800" channel="TV5.ph">
-    <title lang="en">Love at First Spike</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204221500 +0800" stop="20261204224500 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Tonight</title>
-    <category lang="en">News</category>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261204224500 +0800" stop="20261205000000 +0800" channel="TV5.ph">
-    <title lang="en">Mga Nagbabagang Bulaklak</title>
-    <category lang="en">Drama</category>
   </programme>
   <programme start="20261204013000 +0000" stop="20261204020000 +0000" channel="Tap.Sports.ph">
     <title lang="en">ON Point</title>
@@ -3747,54 +2964,7 @@
     <title lang="en">ZUFFA Boxing</title>
     <desc lang="en">ZUFFA Boxing.</desc>
   </programme>
-  <programme start="20261204100000 +0800" stop="20261204120000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Hitman: Oscar Ramos</title>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204140000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Pablik Enemi 1 N 2</title>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261204140000 +0800" stop="20261204160000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Laging Naroon Ka</title>
-    <credits>
-      <actor>Angelu De Leon</actor>
-      <actor>Bobby Andrews</actor>
-    </credits>
-    <date>1997</date>
-    <category lang="en">Drama</category>
-    <category lang="en">Movie</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204181500 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Forgive And Forget</title>
-    <credits>
-      <director>Eddie Garcia</director>
-    </credits>
-    <date>1982</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204181500 +0800" stop="20261204200000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">It's Cool Bulol</title>
-    <date>1998</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204220000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Hotshots</title>
-    <category lang="en">Movie</category>
-    <category lang="en">Musical</category>
-  </programme>
-  <programme start="20261204220000 +0800" stop="20261205001500 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Muling Umawit Ang Puso</title>
-    <date>1995</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261205001500 +0800" stop="20261205020000 +0800" channel="VIVA.Cinema.ph">
+  <programme start="20261204001500 +0800" stop="20261204020000 +0800" channel="VIVA.Cinema.ph">
     <title lang="en">Kaliwa't Kanan, Sakit Ng Katawan</title>
     <credits>
       <actor>Jay Manalo</actor>
@@ -3804,60 +2974,10 @@
     <category lang="en">Sexy</category>
     <category lang="en">Thriller</category>
   </programme>
-  <programme start="20261205020000 +0800" stop="20261205040000 +0800" channel="VIVA.Cinema.ph">
+  <programme start="20261204020000 +0800" stop="20261204040000 +0800" channel="VIVA.Cinema.ph">
     <title lang="en">Si Mario o Si Goko</title>
     <category lang="en">Movie</category>
     <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261204100000 +0800" stop="20261204120000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Blockbuster Sa Umaga</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204120000 +0800" stop="20261204143000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261204143000 +0800" stop="20261204151500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Mommy Guard</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204151500 +0800" stop="20261204160000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">What Lies Beneath</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204160000 +0800" stop="20261204173000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Afternoon Zinema</title>
-  </programme>
-  <programme start="20261204173000 +0800" stop="20261204174500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">TV Patrol Express</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261204174500 +0800" stop="20261204183000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Minute To Win It</title>
-  </programme>
-  <programme start="20261204183000 +0800" stop="20261204200000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">TV Patrol</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261204200000 +0800" stop="20261204204500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Sigabo</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261204204500 +0800" stop="20261204213000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">The Loyalty Game: Level Up</title>
-    <category lang="en">Thriller</category>
-  </programme>
-  <programme start="20261204213000 +0800" stop="20261204221500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Love at First Spike</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261204221500 +0800" stop="20261204224500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Breeze By The Sea</title>
-    <category lang="en">Special</category>
   </programme>
   <programme start="20261204224500 +0800" stop="20261204231500 +0800" channel="a2z.Channel.11.ph">
     <title lang="en">Balitang A2Z</title>
