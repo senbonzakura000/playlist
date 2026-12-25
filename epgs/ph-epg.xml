@@ -115,7 +115,6 @@
   <channel id="TV5.ph">
     <display-name lang="en">TV5</display-name>
     <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/07/17162248/tv5-logo-300x300.png" />
-    <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/07/17162248/tv5-logo-300x300.png" />
     <url>http://www.clickthecity.com</url>
   </channel>
   <channel id="Tap.Sports.ph">
@@ -134,54 +133,6 @@
     <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/10/21172907/a2z-logo-300x300.png" />
     <url>http://www.clickthecity.com</url>
   </channel>
-  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224050000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224070000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224090000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224150000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="A2Z.ph">
-    <title lang="en">A2Z</title>
-    <desc lang="en">A2Z.</desc>
-  </programme>
   <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="A2Z.ph">
     <title lang="en">A2Z</title>
     <desc lang="en">A2Z.</desc>
@@ -326,284 +277,145 @@
     <title lang="en">A2Z</title>
     <desc lang="en">A2Z.</desc>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="ANC.ph">
-    <title lang="en">Executive Class</title>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
   </programme>
-  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="ANC.ph">
-    <title lang="en">Asian Air Safari</title>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
   </programme>
-  <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="ANC.ph">
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="A2Z.ph">
+    <title lang="en">A2Z</title>
+    <desc lang="en">A2Z.</desc>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="ANC.ph">
+    <title lang="en">Chasing Flavors</title>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="ANC.ph">
     <title lang="en">The World Tonight</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261225003000 +0800" stop="20261225010000 +0800" channel="ANC.ph">
-    <title lang="en">Women of Style</title>
+  <programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="ANC.ph">
+    <title lang="en">Insight with April Lee-Tan</title>
+    <category lang="en">Talk</category>
   </programme>
-  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="ANC.ph">
+  <programme start="20261226010000 +0800" stop="20261226020000 +0800" channel="ANC.ph">
     <title lang="en">Headstart with Karen Davila</title>
     <category lang="en">Talk</category>
   </programme>
-  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="ANC.ph">
-    <title lang="en">#NoFilter</title>
-    <category lang="en">Talk</category>
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="ANC.ph">
+    <title lang="en">Local Legends</title>
+    <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="ANC.ph">
-    <title lang="en">My Italy with Margarita</title>
+  <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="ANC.ph">
+    <title lang="en">On Cue</title>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="ANC.ph">
+    <title lang="en">EIC on The Move</title>
     <category lang="en">Lifestyle</category>
   </programme>
-  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="ANC.ph">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="ANC.ph">
     <title lang="en">At The Moment</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="ANC.ph">
-    <title lang="en">Casa Daza</title>
+  <programme start="20261225215000 +0800" stop="20261225233500 +0800" channel="AXN.ph">
+    <title lang="en">The Super Mario Bros. Movie</title>
+    <desc lang="en">While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.</desc>
+    <credits>
+      <director>Michael  Jelenic</director>
+      <director>Aaron  Horvath</director>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Chris Pratt</actor>
+      <actor>Charlie Day</actor>
+      <actor>Keegan-Michael Key</actor>
+      <actor>Jack Black</actor>
+      <actor>Seth Rogen</actor>
+      <actor>Fred Armisen</actor>
+      <actor>Charles Martinet</actor>
+      <actor>Eric Bauza</actor>
+      <actor>Jessica DiCicco</actor>
+      <actor>John DiMaggio</actor>
+      <actor>Scott Menville</actor>
+      <actor>Ashly Burch</actor>
+      <actor>Andy Hirsch</actor>
+      <actor>Phil LaMarr</actor>
+      <producer>Chris Meledandri</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <country lang="en">United States</country>
+    <rating system="MTRCB">
+      <value>PG</value>
+    </rating>
   </programme>
-  <programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="ANC.ph">
-    <title lang="en">Dwellings</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261224224000 +0800" stop="20261224233500 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 2</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261224233500 +0800" stop="20261225003000 +0800" channel="AXN.ph">
+  <programme start="20261225233500 +0800" stop="20261226003000 +0800" channel="AXN.ph">
     <title lang="en">Doc</title>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S1</episode-num>
   </programme>
-  <programme start="20261225003000 +0800" stop="20261225012500 +0800" channel="AXN.ph">
+  <programme start="20261226003000 +0800" stop="20261226012500 +0800" channel="AXN.ph">
     <title lang="en">FBI: International</title>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S4</episode-num>
   </programme>
-  <programme start="20261225012500 +0800" stop="20261225022000 +0800" channel="AXN.ph">
+  <programme start="20261226012500 +0800" stop="20261226022000 +0800" channel="AXN.ph">
     <title lang="en">Red Eye</title>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261225022000 +0800" stop="20261225031500 +0800" channel="AXN.ph">
+  <programme start="20261226022000 +0800" stop="20261226031500 +0800" channel="AXN.ph">
     <title lang="en">Private Eyes 2</title>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261225031500 +0800" stop="20261225034500 +0800" channel="AXN.ph">
-    <title lang="en">Cyril: Simply Magic</title>
-    <category lang="en">Infotainment</category>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="Arirang.ph">
-    <title lang="en">2026 Come Together Music Fest</title>
-    <desc lang="en">2026 Come Together Music Fest.</desc>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="Arirang.ph">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">Countryside Escape.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="Arirang.ph">
-    <title lang="en">New Day At Arirang</title>
-    <desc lang="en">New Day At Arirang.</desc>
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="Arirang.ph">
-    <title lang="en">News Generation [L]"n":"</title>
-    <desc lang="en">News Generation [L]"n":".</desc>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="Arirang.ph">
-    <title lang="en">Culture Crunch [L]"n":"</title>
-    <desc lang="en">Culture Crunch [L]"n":".</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang News 12:00</title>
-    <desc lang="en">Arirang News 12:00.</desc>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="Arirang.ph">
-    <title lang="en">2026 Come Together Music Fest</title>
-    <desc lang="en">2026 Come Together Music Fest.</desc>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Popcon</title>
-    <desc lang="en">K-Popcon.</desc>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Dive [L]"n":"</title>
-    <desc lang="en">K-Culture Dive [L]"n":".</desc>
-  </programme>
-  <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="Arirang.ph">
-    <title lang="en">News Generation [R]"n":"</title>
-    <desc lang="en">News Generation [R]"n":".</desc>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="Arirang.ph">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan.</desc>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224065000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-Stage</title>
-    <desc lang="en">K-Culture Minutes: K-Stage.</desc>
-  </programme>
-  <programme start="20261224065000 +0000" stop="20261224070000 +0000" channel="Arirang.ph">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Hello, K-Heritage.</desc>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224072000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224072000 +0000" stop="20261224073000 +0000" channel="Arirang.ph">
-    <title lang="en">Koreans Are Weird!?</title>
-    <desc lang="en">Koreans Are Weird!?</desc>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="Arirang.ph">
-    <title lang="en">2026 Come Together Music Fest</title>
-    <desc lang="en">2026 Come Together Music Fest.</desc>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="Arirang.ph">
-    <title lang="en">The Daily Report</title>
-    <desc lang="en">The Daily Report.</desc>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="Arirang.ph">
-    <title lang="en">Press Perspective [L]"n":"</title>
-    <desc lang="en">Press Perspective [L]"n":".</desc>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Popcon</title>
-    <desc lang="en">K-Popcon.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="Arirang.ph">
-    <title lang="en">Premium Collection</title>
-    <desc lang="en">Premium Collection.</desc>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="Arirang.ph">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">Countryside Escape.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="Arirang.ph">
-    <title lang="en">Newscenter</title>
-    <desc lang="en">Newscenter.</desc>
-  </programme>
-  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="Arirang.ph">
-    <title lang="en">Within The Frame [R]"n":"</title>
-    <desc lang="en">Within The Frame [R]"n":".</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Dive [R]"n":"</title>
-    <desc lang="en">K-Culture Dive [R]"n":".</desc>
-  </programme>
-  <programme start="20261224123000 +0000" stop="20261224125000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-Stage</title>
-    <desc lang="en">K-Culture Minutes: K-Stage.</desc>
-  </programme>
-  <programme start="20261224125000 +0000" stop="20261224130000 +0000" channel="Arirang.ph">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Hello, K-Heritage.</desc>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224132000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224132000 +0000" stop="20261224133000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="Arirang.ph">
-    <title lang="en">2026 Come Together Music Fest</title>
-    <desc lang="en">2026 Come Together Music Fest.</desc>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="Arirang.ph">
-    <title lang="en">Press Perspective [R]"n":"</title>
-    <desc lang="en">Press Perspective [R]"n":".</desc>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224145000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224145000 +0000" stop="20261224150000 +0000" channel="Arirang.ph">
-    <title lang="en">Koreans Are Weird!?</title>
-    <desc lang="en">Koreans Are Weird!?</desc>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="Arirang.ph">
-    <title lang="en">News Generation [R]"n":"</title>
-    <desc lang="en">News Generation [R]"n":".</desc>
-  </programme>
-  <programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="Arirang.ph">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan.</desc>
-  </programme>
-  <programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="Arirang.ph">
-    <title lang="en">Premium Collection</title>
-    <desc lang="en">Premium Collection.</desc>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="Arirang.ph">
-    <title lang="en">Re: Space</title>
-    <desc lang="en">Re: Space.</desc>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Popcon</title>
-    <desc lang="en">K-Popcon.</desc>
-  </programme>
-  <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Dive [R]"n":"</title>
-    <desc lang="en">K-Culture Dive [R]"n":".</desc>
-  </programme>
-  <programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="Arirang.ph">
-    <title lang="en">2026 Come Together Music Fest</title>
-    <desc lang="en">2026 Come Together Music Fest.</desc>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224193000 +0000" channel="Arirang.ph">
-    <title lang="en">Within The Frame [R]"n":"</title>
-    <desc lang="en">Within The Frame [R]"n":".</desc>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224195000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-Stage</title>
-    <desc lang="en">K-Culture Minutes: K-Stage.</desc>
-  </programme>
-  <programme start="20261224195000 +0000" stop="20261224200000 +0000" channel="Arirang.ph">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Hello, K-Heritage.</desc>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="Arirang.ph">
-    <title lang="en">Countryside Escape</title>
-    <desc lang="en">Countryside Escape.</desc>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224205000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224205000 +0000" stop="20261224210000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="Arirang.ph">
-    <title lang="en">Overdose On You</title>
-    <desc lang="en">Overdose On You.</desc>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="Arirang.ph">
-    <title lang="en">Arirang Special</title>
-    <desc lang="en">Arirang Special.</desc>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224221500 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-People</title>
-    <desc lang="en">K-Culture Minutes: K-People.</desc>
-  </programme>
-  <programme start="20261224221500 +0000" stop="20261224223000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-People</title>
-    <desc lang="en">K-Culture Minutes: K-People.</desc>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224225000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Arts Artists</title>
-    <desc lang="en">K-Arts Artists.</desc>
-  </programme>
-  <programme start="20261224225000 +0000" stop="20261224230000 +0000" channel="Arirang.ph">
-    <title lang="en">Heritage Walks With Little Friend</title>
-    <desc lang="en">Heritage Walks With Little Friend.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="Arirang.ph">
-    <title lang="en">Moo No Plan</title>
-    <desc lang="en">Moo No Plan.</desc>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261224235000 +0000" channel="Arirang.ph">
-    <title lang="en">K-Culture Minutes: K-Now</title>
-    <desc lang="en">K-Culture Minutes: K-Now.</desc>
-  </programme>
-  <programme start="20261224235000 +0000" stop="20261225000000 +0000" channel="Arirang.ph">
-    <title lang="en">Hello, K-Heritage</title>
-    <desc lang="en">Hello, K-Heritage.</desc>
+  <programme start="20261226031500 +0800" stop="20261226043500 +0800" channel="AXN.ph">
+    <title lang="en">The Traitors USA 3</title>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="Arirang.ph">
     <title lang="en">The Making Of K-Pop</title>
@@ -1089,166 +901,6 @@
     <title lang="en">Arirang Special</title>
     <desc lang="en">Arirang Special.</desc>
   </programme>
-  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224023000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224023000 +0000" stop="20261224033000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224053000 +0000" stop="20261224061500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224061500 +0000" stop="20261224070000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224074500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224074500 +0000" stop="20261224083000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224091500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224091500 +0000" stop="20261224093000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224093000 +0000" stop="20261224094500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224094500 +0000" stop="20261224100000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224160000 +0000" stop="20261224164500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224164500 +0000" stop="20261224173000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224183000 +0000" stop="20261224184500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224184500 +0000" stop="20261224191500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224191500 +0000" stop="20261224194500 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224194500 +0000" stop="20261224200000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="Bloomberg.ph">
-    <title lang="en">Bloomberg TV</title>
-    <desc lang="en">Bloomberg TV.</desc>
-  </programme>
   <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Bloomberg.ph">
     <title lang="en">Bloomberg TV</title>
     <desc lang="en">Bloomberg TV.</desc>
@@ -1717,349 +1369,255 @@
     <title lang="en">Bloomberg TV</title>
     <desc lang="en">Bloomberg TV.</desc>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261225010000 +0800" channel="Cinema.One.ph">
-    <title lang="en">The Super Parental Guardians</title>
-    <desc lang="en">A family movie that revolves around unlikely \"parents\" Arci and Paco. Arci gains custody of his best friend's children Megan and Ernie just before she dies. The children's uncle, Paco, has no choice but to join this newfound family. Arci and Paco will now embark on the craziest and greatest adventure of their lives as they play the roles of Momshie and Popshie to both Megan and Ernie.</desc>
-    <credits>
-      <actor>Vice Ganda</actor>
-      <actor>Coco Martin</actor>
-      <actor>Awra Briguela</actor>
-      <actor>Matet de Leon</actor>
-      <actor>Onyok Pineda</actor>
-      <actor>Pepe Herrera</actor>
-      <actor>Assunta De Rossi</actor>
-      <actor>Joem Bascon</actor>
-      <actor>Kiray Celis</actor>
-      <actor>Lassy Marquez</actor>
-      <actor>Negi Molina</actor>
-      <actor>Kiko Matos</actor>
-      <actor>Lao Rodriguez</actor>
-    </credits>
-    <date>2016</date>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228054500 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228054500 +0000" stop="20261228063000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228071500 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228071500 +0000" stop="20261228080000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228084500 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228084500 +0000" stop="20261228090000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228091500 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228091500 +0000" stop="20261228100000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228123000 +0000" stop="20261228130000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228155000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228155000 +0000" stop="20261228164000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228164000 +0000" stop="20261228173000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228191500 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228191500 +0000" stop="20261228200000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="Bloomberg.ph">
+    <title lang="en">Bloomberg TV</title>
+    <desc lang="en">Bloomberg TV.</desc>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225020000 +0800" channel="Cinema.One.ph">
+    <title lang="en">Dyesebel</title>
+    <date>1963</date>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
   </programme>
-  <programme start="20261225010000 +0800" stop="20261225030000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Daddy O, Baby O</title>
-    <desc lang="en">A middle aged bachelor Mario spent his life taking care of his eccentric sister Brenda. He sells goodies in a mobile cart for a living. His daily routine gets a sudden turnaround when his dying friend Arnold made him promise to take care of his daughter Ana. But Ana is not just an ordinary little girl, despite her angelic look; she is cunning and mischievous who is in search of her estranged mother. Mario and Ana agreed that they would earn money to look for Ana’s mother in Cebu, but Ana should tame down. Mario performs his new task as a father to the orphan child in a very unconventional way. But through the help of a beautiful teacher named Maribel, he would always keep things going.</desc>
-    <credits>
-      <director>Eric Quizon</director>
-      <actor>Dolphy</actor>
-      <actor>Serena Dalrymple</actor>
-      <actor>Angel Aquino</actor>
-      <actor>Roldan Aquino</actor>
-      <actor>Gloria Romero</actor>
-      <actor>Angelica Panganiban</actor>
-      <actor>Carlo Aquino</actor>
-      <actor>John Prats</actor>
-      <actor>Vhong Navarro</actor>
-      <actor>Gary Lim</actor>
-      <actor>Lito Pimentel</actor>
-      <actor>Archie Adamos</actor>
-      <producer>Malou N. Santos</producer>
-    </credits>
-    <date>2000</date>
+  <programme start="20261225020000 +0800" stop="20261225040000 +0800" channel="Cinema.One.ph">
+    <title lang="en">Yakapin Mo Ang Umaga</title>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
   </programme>
-  <programme start="20261224224500 +0800" stop="20261224233500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Hoarders S16</title>
+  <programme start="20261225224500 +0800" stop="20261225233500 +0800" channel="Crime.Investigation.ph">
+    <title lang="en">My Strange Arrest S2</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261224233500 +0800" stop="20261225002500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Hoarders S16</title>
+  <programme start="20261225233500 +0800" stop="20261226002500 +0800" channel="Crime.Investigation.ph">
+    <title lang="en">Sleeping With A Killer S2</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261225002500 +0800" stop="20261225012000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Accused: Guilty Or Innocent? S7</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261225012000 +0800" stop="20261225021500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Interrogation Raw S2</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261225021500 +0800" stop="20261225031000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Hoarders S16</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261225031000 +0800" stop="20261225040500 +0800" channel="Crime.Investigation.ph">
+  <programme start="20261226002500 +0800" stop="20261226012000 +0800" channel="Crime.Investigation.ph">
     <title lang="en">Killer Investigations</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="GMA.ph">
+  <programme start="20261226012000 +0800" stop="20261226021500 +0800" channel="Crime.Investigation.ph">
+    <title lang="en">Murder In The 21st</title>
+    <category lang="en">Documentary</category>
+  </programme>
+  <programme start="20261226021500 +0800" stop="20261226031000 +0800" channel="Crime.Investigation.ph">
+    <title lang="en">My Strange Arrest S2</title>
+    <category lang="en">Documentary</category>
+  </programme>
+  <programme start="20261226031000 +0800" stop="20261226040500 +0800" channel="Crime.Investigation.ph">
+    <title lang="en">Taking The Stand S3</title>
+    <category lang="en">Documentary</category>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="GMA.ph">
     <title lang="en">The Kinnaree Conspiracy</title>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261224223000 +0800" stop="20261224230500 +0800" channel="GTV.ph">
+  <programme start="20261225223000 +0800" stop="20261225230500 +0800" channel="GTV.ph">
     <title lang="en">Task Force Firewall</title>
     <category lang="en">Action/Adventure</category>
   </programme>
-  <programme start="20261224230500 +0800" stop="20261224232500 +0800" channel="GTV.ph">
+  <programme start="20261225230500 +0800" stop="20261225232500 +0800" channel="GTV.ph">
     <title lang="en">State Of The Nation</title>
     <category lang="en">Talk</category>
   </programme>
-  <programme start="20261224220000 +0800" stop="20261224231500 +0800" channel="Jeepney.TV.ph">
+  <programme start="20261225220000 +0800" stop="20261225231500 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Vietnam Rose</title>
     <category lang="en">Drama</category>
     <category lang="en">Romance</category>
   </programme>
-  <programme start="20261224231500 +0800" stop="20261225001500 +0800" channel="Jeepney.TV.ph">
+  <programme start="20261225231500 +0800" stop="20261226001500 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Los Bastardos</title>
     <category lang="en">Action/Adventure</category>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261225001500 +0800" stop="20261225004500 +0800" channel="Jeepney.TV.ph">
+  <programme start="20261226001500 +0800" stop="20261226004500 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Since I Found You</title>
     <category lang="en">Comedy</category>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261225004500 +0800" stop="20261225012000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Budoy</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261225012000 +0800" stop="20261225020000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Darating Ang Umaga</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261225020000 +0800" stop="20261225024500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Imortal</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Horror</category>
-  </programme>
-  <programme start="20261225024500 +0800" stop="20261225033000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Dream Dad</title>
+  <programme start="20261226004500 +0800" stop="20261226014500 +0800" channel="Jeepney.TV.ph">
+    <title lang="en">Home Along Da Riles</title>
     <category lang="en">Comedy</category>
-    <category lang="en">Kids/Family</category>
   </programme>
-  <programme start="20261225033000 +0800" stop="20261225044500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Vietnam Rose</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
+  <programme start="20261226014500 +0800" stop="20261226023000 +0800" channel="Jeepney.TV.ph">
+    <title lang="en">Oki Doki Doc</title>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261224224500 +0800" stop="20261224231500 +0800" channel="Kapamilya.Channel.ph">
+  <programme start="20261225224500 +0800" stop="20261225231500 +0800" channel="Kapamilya.Channel.ph">
     <title lang="en">The World Tonight</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261224231500 +0800" stop="20261225020000 +0800" channel="Kapamilya.Channel.ph">
+  <programme start="20261225231500 +0800" stop="20261226020000 +0800" channel="Kapamilya.Channel.ph">
     <title lang="en">Movie Central Presents</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261225020000 +0800" stop="20261225034500 +0800" channel="Kapamilya.Channel.ph">
+  <programme start="20261226020000 +0800" stop="20261226034500 +0800" channel="Kapamilya.Channel.ph">
     <title lang="en">Movie Central Presents</title>
     <category lang="en">Special</category>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224002000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224002000 +0000" stop="20261224004000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224004000 +0000" stop="20261224010000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224012000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224012000 +0000" stop="20261224014000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224014000 +0000" stop="20261224020000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224022000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224022000 +0000" stop="20261224024000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224024000 +0000" stop="20261224030000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224032000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224032000 +0000" stop="20261224034000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224034000 +0000" stop="20261224040000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224042000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224042000 +0000" stop="20261224044000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224044000 +0000" stop="20261224050000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224052000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224052000 +0000" stop="20261224054000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224054000 +0000" stop="20261224060000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224062000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224062000 +0000" stop="20261224064000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224064000 +0000" stop="20261224070000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224072000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224072000 +0000" stop="20261224074000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224074000 +0000" stop="20261224080000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224082000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224082000 +0000" stop="20261224084000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224084000 +0000" stop="20261224090000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224092000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224092000 +0000" stop="20261224094000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224094000 +0000" stop="20261224100000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224102000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224102000 +0000" stop="20261224104000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224104000 +0000" stop="20261224110000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224112000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224112000 +0000" stop="20261224114000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224114000 +0000" stop="20261224120000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224122000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224122000 +0000" stop="20261224124000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224124000 +0000" stop="20261224130000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224132000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224132000 +0000" stop="20261224134000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224134000 +0000" stop="20261224140000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224142000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224142000 +0000" stop="20261224144000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224144000 +0000" stop="20261224220000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224222000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224222000 +0000" stop="20261224224000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224224000 +0000" stop="20261224230000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224232000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224232000 +0000" stop="20261224234000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261224234000 +0000" stop="20261225000000 +0000" channel="Knowledge.Channel.ph">
-    <title lang="en">Knowledge Channel</title>
-    <desc lang="en">Knowledge Channel.</desc>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225002000 +0000" channel="Knowledge.Channel.ph">
     <title lang="en">Knowledge Channel</title>
@@ -2673,53 +2231,209 @@
     <title lang="en">Knowledge Channel</title>
     <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228000000 +0000" stop="20261228002000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224030000 +0000" stop="20261224050000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228002000 +0000" stop="20261228004000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224050000 +0000" stop="20261224070000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228004000 +0000" stop="20261228010000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224070000 +0000" stop="20261224090000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228010000 +0000" stop="20261228012000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228012000 +0000" stop="20261228014000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228014000 +0000" stop="20261228020000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224130000 +0000" stop="20261224150000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228020000 +0000" stop="20261228022000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228022000 +0000" stop="20261228024000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228024000 +0000" stop="20261228030000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228030000 +0000" stop="20261228032000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228032000 +0000" stop="20261228034000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
-  <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="Moonbug.Kids.ph">
-    <title lang="en">Moonbug</title>
-    <desc lang="en">Moonbug.</desc>
+  <programme start="20261228034000 +0000" stop="20261228040000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228042000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228042000 +0000" stop="20261228044000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228044000 +0000" stop="20261228050000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228052000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228052000 +0000" stop="20261228054000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228054000 +0000" stop="20261228060000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228062000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228062000 +0000" stop="20261228064000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228064000 +0000" stop="20261228070000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228072000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228072000 +0000" stop="20261228074000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228074000 +0000" stop="20261228080000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228082000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228082000 +0000" stop="20261228084000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228084000 +0000" stop="20261228090000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228092000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228092000 +0000" stop="20261228094000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228094000 +0000" stop="20261228100000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228102000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228102000 +0000" stop="20261228104000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228104000 +0000" stop="20261228110000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228112000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228112000 +0000" stop="20261228114000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228114000 +0000" stop="20261228120000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228122000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228122000 +0000" stop="20261228124000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228124000 +0000" stop="20261228130000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228132000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228132000 +0000" stop="20261228134000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228134000 +0000" stop="20261228140000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228142000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228142000 +0000" stop="20261228144000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228144000 +0000" stop="20261228220000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228222000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228222000 +0000" stop="20261228224000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228224000 +0000" stop="20261228230000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261228232000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228232000 +0000" stop="20261228234000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228234000 +0000" stop="20261229000000 +0000" channel="Knowledge.Channel.ph">
+    <title lang="en">Knowledge Channel</title>
+    <desc lang="en">Knowledge Channel.</desc>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="Moonbug.Kids.ph">
     <title lang="en">Moonbug</title>
@@ -2865,176 +2579,162 @@
     <title lang="en">Moonbug</title>
     <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="Net.25.ph">
-    <title lang="en">Tomorrow Today</title>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="Net.25.ph">
-    <title lang="en">Letters and Music</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="Net.25.ph">
-    <title lang="en">Ang Iglesia Ni Cristo</title>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261225003000 +0800" stop="20261225010000 +0800" channel="Net.25.ph">
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="Moonbug.Kids.ph">
+    <title lang="en">Moonbug</title>
+    <desc lang="en">Moonbug.</desc>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="Net.25.ph">
+    <title lang="en">Open for Business</title>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="Net.25.ph">
+    <title lang="en">That's in the Bible</title>
+    <category lang="en">Special</category>
+  </programme>
+  <programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="Net.25.ph">
     <title lang="en">Ang Matuod nga Pagtuo</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="Net.25.ph">
-    <title lang="en">Your Light Forever</title>
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="Net.25.ph">
+    <title lang="en">INC international Edition</title>
+    <category lang="en">Special</category>
   </programme>
-  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="Net.25.ph">
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="Net.25.ph">
+    <title lang="en">Gabay Sa Mabuting Asal</title>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="Net.25.ph">
     <title lang="en">Executive News Feature</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261225023000 +0800" stop="20261225033000 +0800" channel="Net.25.ph">
-    <title lang="en">INCinema</title>
-    <category lang="en">Special</category>
+  <programme start="20261226023000 +0800" stop="20261226033000 +0800" channel="Net.25.ph">
+    <title lang="en">Landas Ng Buhay</title>
   </programme>
-  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="Net.25.ph">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="Net.25.ph">
     <title lang="en">Turning Point</title>
   </programme>
-  <programme start="20261224213000 +0800" stop="20261224233000 +0800" channel="PBO.ph">
-    <title lang="en">Miss Granny</title>
-    <desc lang="en">Fely is an elderly woman who finds second chance at youth after a visit to a mysterious photo studio.</desc>
-    <credits>
-      <actor>Sarah Geronimo</actor>
-      <actor>James Reid</actor>
-      <actor>Xian Lim</actor>
-      <actor>Danita Paner</actor>
-      <actor>Nova Villa</actor>
-      <actor>Lotlot De Leon</actor>
-      <actor>Marissa Delgado</actor>
-      <actor>Nonie Buencamino</actor>
-      <actor>Kim Molina</actor>
-      <actor>Kedebon Colim</actor>
-      <actor>Pio Balbuena</actor>
-      <actor>Angeli Bayani</actor>
-      <actor>Mara Lopez</actor>
-      <actor>Jojit Lorenzo</actor>
-      <actor>Christian Bautista</actor>
-      <actor>Maine Mendoza</actor>
-      <actor>Boboy Garrovillo</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Music</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="Net.25.ph">
+    <title lang="en">#Panatag</title>
+    <category lang="en">Special</category>
   </programme>
-  <programme start="20261224233000 +0800" stop="20261225013000 +0800" channel="PBO.ph">
-    <title lang="en">My Zombabe</title>
-    <desc lang="en">Due to a zombie apocalypse, Pong is the loneliest man on the planet. This all changes when Yasmin turns up, a beautiful woman in the process of zombifying.</desc>
+  <programme start="20261226043000 +0800" stop="20261226043000 +0800" channel="Net.25.ph">
+    <title lang="en">Lingap Stories</title>
+    <category lang="en">Public Service</category>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225233000 +0800" channel="PBO.ph">
+    <title lang="en">Roadtrip</title>
+    <desc lang="en">Five friends go on a roadtrip to visit the wake of a friend.</desc>
     <credits>
-      <actor>Kim Molina</actor>
-      <actor>Empoy Marquez</actor>
-      <writer>Juvy Galamiton</writer>
+      <director>Andoy Ranay</director>
+      <actor>Janice de Belen</actor>
+      <actor>Gelli  De Belen</actor>
+      <actor>Candy Pangilinan</actor>
+      <actor>John Lapus</actor>
+      <actor>Christian Vasquez</actor>
+      <actor>Ana Abad-Santos</actor>
+      <actor>Paolo O'Hara</actor>
+      <actor>Maricar Dela Fuente</actor>
+      <producer>Vic Del Rosario Jr.</producer>
+      <producer>Veronique del Rosario-Corpus</producer>
     </credits>
     <date>2024</date>
     <category lang="en">Movie</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Romance</category>
+    <category lang="en">Drama</category>
     <country lang="en">Philippines</country>
     <rating system="MTRCB">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261225013000 +0800" stop="20261225033000 +0800" channel="PBO.ph">
-    <title lang="en">Tusong Twosome</title>
+  <programme start="20261225233000 +0800" stop="20261226013000 +0800" channel="PBO.ph">
+    <title lang="en">366</title>
     <credits>
-      <actor>Andrew Epstein</actor>
-      <actor>Joanne Quintas</actor>
+      <director>Bela Padilla</director>
+      <actor>Bela Padilla</actor>
+      <actor>JC Santos</actor>
+      <actor>Zanjoe Marudo</actor>
+      <actor>Alma Moreno</actor>
+      <writer>Bela Padilla</writer>
     </credits>
-    <date>2001</date>
-    <category lang="en">Comedy</category>
+    <date>2022</date>
     <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <country lang="en">Philippines</country>
+  </programme>
+  <programme start="20261226013000 +0800" stop="20261226033000 +0800" channel="PBO.ph">
+    <title lang="en">Will You Be My Ex?</title>
+    <desc lang="en">Meet Chris (Julia Barretto), a free-spirited and fun-loving woman from a family of artists and theater actors. Also, get to know Joey (Diego Loyzaga), a quiet, formal young man from a well-respected family. Though completely opposites, they meet and fall in love. However, as they plan for their future, fate interferes and gives them problems that are too hard to handle. Until they meet again a few years later and old feelings that never left begin to resurface again. Can they make it work this time? Or will their current lives hinder them from rekindling their past?</desc>
+    <credits>
+      <actor>Julia Barretto</actor>
+      <actor>Diego Loyzaga</actor>
+      <actor>Bea Binene</actor>
+      <actor>Divine Aucina</actor>
+      <actor>Benj  Manalo</actor>
+      <actor>Mickey Ferriols</actor>
+      <actor>Debbie Garcia</actor>
+      <actor>Phoemela Baranda</actor>
+      <actor>Disney Aguila</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <country lang="en">Philippines</country>
     <rating system="MTRCB">
-      <value>PG</value>
+      <value>R-13</value>
     </rating>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">A Kiss in The Rain</title>
+  <programme start="20261225000000 +0800" stop="20261225020000 +0800" channel="Solar.Flix.ph">
+    <title lang="en">Three Men And A Lola</title>
   </programme>
-  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">A Kiss in The Rain</title>
-  </programme>
-  <programme start="20261224020000 +0800" stop="20261224040000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Isla Paraiso</title>
-    <category lang="en">Drama</category>
-    <category lang="en">Movie</category>
-    <category lang="en">Sexy</category>
-  </programme>
-  <programme start="20261224000000 +0800" stop="20261224043000 +0800" channel="TV5.ph">
-    <title lang="en">Oras Ng Himala</title>
-    <category lang="en">Religion</category>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Women of Wrestling Season 2</title>
-    <desc lang="en">Women of Wrestling Season 2.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">EASL 2026-27</title>
-    <desc lang="en">EASL 2026-27.</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">MONSTER Jam 2023</title>
-    <desc lang="en">MONSTER Jam 2023.</desc>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">MOTORCLUB</title>
-    <desc lang="en">MOTORCLUB.</desc>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">EASL 2026-27</title>
-    <desc lang="en">EASL 2026-27.</desc>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224080000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">ZUFFA Boxing</title>
-    <desc lang="en">ZUFFA Boxing.</desc>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224100000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026</title>
-    <desc lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224120000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">NBL PILIPINAS Governor's Cup 2026</title>
-    <desc lang="en">NBL PILIPINAS Governor's Cup 2026.</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224143000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">EASL 2026-27</title>
-    <desc lang="en">EASL 2026-27.</desc>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Straight up Steve Austin S2</title>
-    <desc lang="en">Straight up Steve Austin S2.</desc>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Women of Wrestling Season 2</title>
-    <desc lang="en">Women of Wrestling Season 2.</desc>
-  </programme>
-  <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">NBL PILIPINAS Governor's Cup 2026</title>
-    <desc lang="en">NBL PILIPINAS Governor's Cup 2026.</desc>
-  </programme>
-  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Golden Boy CLASSICS</title>
-    <desc lang="en">Golden Boy CLASSICS.</desc>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224213000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026</title>
-    <desc lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026.</desc>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224233000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">EASL 2026-27</title>
-    <desc lang="en">EASL 2026-27.</desc>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225003000 +0000" channel="Tap.Sports.ph">
-    <title lang="en">Jay Leno's Garage</title>
-    <desc lang="en">Jay Leno's Garage.</desc>
+  <programme start="20261225020000 +0800" stop="20261225040000 +0800" channel="Solar.Flix.ph">
+    <title lang="en">Heartache City</title>
   </programme>
   <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="Tap.Sports.ph">
     <title lang="en">ON Point</title>
@@ -3232,21 +2932,91 @@
     <title lang="en">Women of Wrestling Season 2</title>
     <desc lang="en">Women of Wrestling Season 2.</desc>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224020000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Okey Si Ma'am</title>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">SUPERBOUTS</title>
+    <desc lang="en">SUPERBOUTS.</desc>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">HEROES of Lucha Libre</title>
+    <desc lang="en">HEROES of Lucha Libre.</desc>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">NBL PILIPINAS Governor's Cup 2026</title>
+    <desc lang="en">NBL PILIPINAS Governor's Cup 2026.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">Jay Leno's Garage</title>
+    <desc lang="en">Jay Leno's Garage.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">World's Strongest Man</title>
+    <desc lang="en">World's Strongest Man.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">Women of Wrestling Season 2</title>
+    <desc lang="en">Women of Wrestling Season 2.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">FIFA ASEAN Cup 2026</title>
+    <desc lang="en">FIFA ASEAN Cup 2026.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228120000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">NBL PILIPINAS Governor's Cup 2026</title>
+    <desc lang="en">NBL PILIPINAS Governor's Cup 2026.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228143000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">EASL 2026-27</title>
+    <desc lang="en">EASL 2026-27.</desc>
+  </programme>
+  <programme start="20261228143000 +0000" stop="20261228153000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">HEROES of Lucha Libre</title>
+    <desc lang="en">HEROES of Lucha Libre.</desc>
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">DRIVE S4</title>
+    <desc lang="en">DRIVE S4.</desc>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">NBL PILIPINAS Governor's Cup 2026</title>
+    <desc lang="en">NBL PILIPINAS Governor's Cup 2026.</desc>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">EASL 2026-27</title>
+    <desc lang="en">EASL 2026-27.</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">Jay Leno's Garage</title>
+    <desc lang="en">Jay Leno's Garage.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026</title>
+    <desc lang="en">Maharlika Pilipinas Pickleball Tour (MPPT) 2026.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="Tap.Sports.ph">
+    <title lang="en">ZUFFA Boxing</title>
+    <desc lang="en">ZUFFA Boxing.</desc>
+  </programme>
+  <programme start="20261225003000 +0800" stop="20261225021500 +0800" channel="VIVA.Cinema.ph">
+    <title lang="en">Hiram Na Mukha</title>
     <credits>
-      <director>Mac Alejandre</director>
+      <director>Joel Lamangan</director>
     </credits>
-    <date>1995</date>
+    <date>1992</date>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
   </programme>
-  <programme start="20261224020000 +0800" stop="20261224040000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Teacher, Teacher I Love You</title>
+  <programme start="20261225021500 +0800" stop="20261225041500 +0800" channel="VIVA.Cinema.ph">
+    <title lang="en">Maruja</title>
+    <credits>
+      <actor>Carmina Villaroel</actor>
+      <actor>Eric Quizon</actor>
+      <actor>Jaclyn Jose</actor>
+      <actor>Albert Martinez</actor>
+    </credits>
+    <category lang="en">Drama</category>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261224224500 +0800" stop="20261224231500 +0800" channel="a2z.Channel.11.ph">
+  <programme start="20261225224500 +0800" stop="20261225231500 +0800" channel="a2z.Channel.11.ph">
     <title lang="en">Balitang A2Z</title>
     <category lang="en">News</category>
   </programme>
