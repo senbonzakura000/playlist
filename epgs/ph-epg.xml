@@ -131,7 +131,6 @@
   <channel id="a2z.Channel.11.ph">
     <display-name lang="en">a2z Channel 11</display-name>
     <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/10/21172907/a2z-logo-300x300.png" />
-    <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/10/21172907/a2z-logo-300x300.png" />
     <url>http://www.clickthecity.com</url>
   </channel>
   <programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="A2Z.ph">
@@ -330,201 +329,50 @@
     <title lang="en">A2Z</title>
     <desc lang="en">A2Z.</desc>
   </programme>
-  <programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="ANC.ph">
-    <title lang="en">Dayaw</title>
-  </programme>
-  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="ANC.ph">
-    <title lang="en">My Puhunan Kaya Mo!</title>
-    <category lang="en">Infotainment</category>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="ANC.ph">
-    <title lang="en">Dateline Philippines</title>
-  </programme>
-  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="ANC.ph">
-    <title lang="en">Insight with April Lee-Tan</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="ANC.ph">
-    <title lang="en">Rev</title>
-  </programme>
-  <programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="ANC.ph">
-    <title lang="en">Asian Air Safari</title>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="ANC.ph">
-    <title lang="en">Hot Copy on Headstart with Karen Davila</title>
-    <category lang="en">News</category>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="ANC.ph">
-    <title lang="en">Chasing Flavors</title>
-  </programme>
-  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="ANC.ph">
-    <title lang="en">Tao Po!</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226163000 +0800" stop="20261226171500 +0800" channel="ANC.ph">
-    <title lang="en">Maaram Isla Ng Panay</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226171500 +0800" stop="20261226181500 +0800" channel="ANC.ph">
-    <title lang="en">TV Patrol Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226181500 +0800" stop="20261226183000 +0800" channel="ANC.ph">
-    <title lang="en">Gourmet Takeaway</title>
-    <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="ANC.ph">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <category lang="en">Talk</category>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="ANC.ph">
-    <title lang="en">At The Moment</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="ANC.ph">
-    <title lang="en">My Italy with Margarita</title>
-    <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="ANC.ph">
-    <title lang="en">Mobil 1 The Grid</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="ANC.ph">
-    <title lang="en">Rev</title>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226213000 +0800" channel="ANC.ph">
+  <programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="ANC.ph">
     <title lang="en">The World Tonight</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261226213000 +0800" stop="20261226220000 +0800" channel="ANC.ph">
-    <title lang="en">Executive Class</title>
-  </programme>
-  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="ANC.ph">
-    <title lang="en">Asian Le Mans Series</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="ANC.ph">
-    <title lang="en">Metabeats</title>
-    <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261227000000 +0800" stop="20261227003000 +0800" channel="ANC.ph">
-    <title lang="en">The World Tonight</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261227003000 +0800" stop="20261227010000 +0800" channel="ANC.ph">
+  <programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="ANC.ph">
     <title lang="en">Local Legends</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261227010000 +0800" stop="20261227013000 +0800" channel="ANC.ph">
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="ANC.ph">
     <title lang="en">Tao Po!</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="ANC.ph">
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="ANC.ph">
     <title lang="en">At The Moment</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261227020000 +0800" stop="20261227030000 +0800" channel="ANC.ph">
+  <programme start="20261226020000 +0800" stop="20261226030000 +0800" channel="ANC.ph">
     <title lang="en">24x24</title>
   </programme>
-  <programme start="20261227030000 +0800" stop="20261227033000 +0800" channel="ANC.ph">
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="ANC.ph">
     <title lang="en">On Cue</title>
   </programme>
-  <programme start="20261227033000 +0800" stop="20261227040000 +0800" channel="ANC.ph">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="ANC.ph">
     <title lang="en">LSS: The Martin Nievera Show</title>
     <category lang="en">Talk</category>
   </programme>
-  <programme start="20261227040000 +0800" stop="20261227043000 +0800" channel="ANC.ph">
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="ANC.ph">
     <title lang="en">G Diaries: Stronger Together</title>
     <category lang="en">Lifestyle</category>
   </programme>
-  <programme start="20261226105000 +0800" stop="20261226114500 +0800" channel="AXN.ph">
-    <title lang="en">Hudson &amp; Rex</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S8</episode-num>
-  </programme>
-  <programme start="20261226114500 +0800" stop="20261226124000 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 2</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226124000 +0800" stop="20261226133500 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 2</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226133500 +0800" stop="20261226143000 +0800" channel="AXN.ph">
-    <title lang="en">Private Eyes 2</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226170000 +0800" channel="AXN.ph">
-    <title lang="en">Taiwan Professional Basketball League 2026-27</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="AXN.ph">
-    <title lang="en">Cyril: Simply Magic</title>
-    <category lang="en">Infotainment</category>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="AXN.ph">
-    <title lang="en">Doc</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S1</episode-num>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="AXN.ph">
-    <title lang="en">Doc</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S1</episode-num>
-  </programme>
-  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="AXN.ph">
-    <title lang="en">Elsbeth</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226215000 +0800" channel="AXN.ph">
+  <programme start="20261226001500 +0800" stop="20261226011000 +0800" channel="AXN.ph">
     <title lang="en">The Rainmaker</title>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261226215000 +0800" stop="20261227001500 +0800" channel="AXN.ph">
-    <title lang="en">White House Down</title>
-    <desc lang="en">When the White House is attacked, a cop taking a tour with his daughter springs into action and tries to save the president.</desc>
-    <credits>
-      <director>Roland Emmerich</director>
-      <actor>Channing Tatum</actor>
-      <actor>Jamie Foxx</actor>
-      <actor>Jason Clarke</actor>
-      <actor>Richard Jenkins</actor>
-      <actor>Joey King</actor>
-      <actor>Maggie Gyllenhaal</actor>
-      <actor>James Woods</actor>
-      <writer>James Vanderbilt</writer>
-    </credits>
-    <date>2013</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Thriller</category>
-    <icon src="http://www.clickthecity.com/movies/img/13941.jpg" />
-    <country lang="en">United States</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>3.5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261227001500 +0800" stop="20261227011000 +0800" channel="AXN.ph">
-    <title lang="en">The Rainmaker</title>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261227011000 +0800" stop="20261227030000 +0800" channel="AXN.ph">
+  <programme start="20261226011000 +0800" stop="20261226030000 +0800" channel="AXN.ph">
     <title lang="en">Hurry Up Tomorrow</title>
     <category lang="en">Thriller</category>
   </programme>
-  <programme start="20261227030000 +0800" stop="20261227033000 +0800" channel="AXN.ph">
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="AXN.ph">
     <title lang="en">Cyril: Simply Magic</title>
     <category lang="en">Infotainment</category>
   </programme>
-  <programme start="20261227033000 +0800" stop="20261227042000 +0800" channel="AXN.ph">
+  <programme start="20261226033000 +0800" stop="20261226042000 +0800" channel="AXN.ph">
     <title lang="en">FBI: International</title>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S4</episode-num>
@@ -824,6 +672,510 @@
   <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="Arirang.ph">
     <title lang="en">Arirang Special</title>
     <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="Arirang.ph">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">Countryside Escape.</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="Arirang.ph">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">Countryside Escape.</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Popcon</title>
+    <desc lang="en">K-Popcon.</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="Arirang.ph">
+    <title lang="en">The Making Of K-Pop</title>
+    <desc lang="en">The Making Of K-Pop.</desc>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="Arirang.ph">
+    <title lang="en">Pocket Soundtrack</title>
+    <desc lang="en">Pocket Soundtrack.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="Arirang.ph">
+    <title lang="en">Premium Collection</title>
+    <desc lang="en">Premium Collection.</desc>
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="Arirang.ph">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan.</desc>
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="Arirang.ph">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan.</desc>
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="Arirang.ph">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan.</desc>
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="Arirang.ph">
+    <title lang="en">I'm Live</title>
+    <desc lang="en">I'm Live.</desc>
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="Arirang.ph">
+    <title lang="en">Regional Tastes: Chungcheong</title>
+    <desc lang="en">Regional Tastes: Chungcheong.</desc>
+  </programme>
+  <programme start="20261227223000 +0000" stop="20261227225000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Arts Artists</title>
+    <desc lang="en">K-Arts Artists.</desc>
+  </programme>
+  <programme start="20261227225000 +0000" stop="20261227230000 +0000" channel="Arirang.ph">
+    <title lang="en">Heritage Walks With Little Friend</title>
+    <desc lang="en">Heritage Walks With Little Friend.</desc>
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Arirang.ph">
+    <title lang="en">The Art Of Pairing</title>
+    <desc lang="en">The Art Of Pairing.</desc>
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261227235000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">K-Culture Minutes: K-Now.</desc>
+  </programme>
+  <programme start="20261227235000 +0000" stop="20261228000000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="Arirang.ph">
+    <title lang="en">Smartbiz Accelerators</title>
+    <desc lang="en">Smartbiz Accelerators.</desc>
+  </programme>
+  <programme start="20261228003000 +0000" stop="20261228005000 +0000" channel="Arirang.ph">
+    <title lang="en">Korea Travelogue 6(20분)</title>
+    <desc lang="en">Korea Travelogue 6(20분).</desc>
+  </programme>
+  <programme start="20261228005000 +0000" stop="20261228010000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="Arirang.ph">
+    <title lang="en">New Day At Arirang</title>
+    <desc lang="en">New Day At Arirang.</desc>
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="Arirang.ph">
+    <title lang="en">Culture Crunch</title>
+    <desc lang="en">Culture Crunch.</desc>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang News 12:00</title>
+    <desc lang="en">Arirang News 12:00.</desc>
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="Arirang.ph">
+    <title lang="en">Smartbiz Accelerators</title>
+    <desc lang="en">Smartbiz Accelerators.</desc>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="Arirang.ph">
+    <title lang="en">Performarts Reload</title>
+    <desc lang="en">Performarts Reload.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="Arirang.ph">
+    <title lang="en">The Art Of Pairing</title>
+    <desc lang="en">The Art Of Pairing.</desc>
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228065000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">K-Culture Minutes: K-Now.</desc>
+  </programme>
+  <programme start="20261228065000 +0000" stop="20261228070000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228072000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261228072000 +0000" stop="20261228073000 +0000" channel="Arirang.ph">
+    <title lang="en">Koreans Are Weird!?</title>
+    <desc lang="en">Koreans Are Weird!?</desc>
+  </programme>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="Arirang.ph">
+    <title lang="en">Smartbiz Accelerators</title>
+    <desc lang="en">Smartbiz Accelerators.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="Arirang.ph">
+    <title lang="en">The Daily Report</title>
+    <desc lang="en">The Daily Report.</desc>
+  </programme>
+  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="Arirang.ph">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Press Perspective.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="Arirang.ph">
+    <title lang="en">Performarts Reload</title>
+    <desc lang="en">Performarts Reload.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="Arirang.ph">
+    <title lang="en">Regional Tastes: Chungcheong</title>
+    <desc lang="en">Regional Tastes: Chungcheong.</desc>
+  </programme>
+  <programme start="20261228103000 +0000" stop="20261228105000 +0000" channel="Arirang.ph">
+    <title lang="en">Korea Travelogue 6(20분)</title>
+    <desc lang="en">Korea Travelogue 6(20분).</desc>
+  </programme>
+  <programme start="20261228105000 +0000" stop="20261228110000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="Arirang.ph">
+    <title lang="en">Newscenter</title>
+    <desc lang="en">Newscenter.</desc>
+  </programme>
+  <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="Arirang.ph">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">Within The Frame.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261228123000 +0000" stop="20261228125000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">K-Culture Minutes: K-Now.</desc>
+  </programme>
+  <programme start="20261228125000 +0000" stop="20261228130000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="Arirang.ph">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Press Perspective.</desc>
+  </programme>
+  <programme start="20261228143000 +0000" stop="20261228145000 +0000" channel="Arirang.ph">
+    <title lang="en">The Grand Heritage K-Asmr</title>
+    <desc lang="en">The Grand Heritage K-Asmr.</desc>
+  </programme>
+  <programme start="20261228145000 +0000" stop="20261228150000 +0000" channel="Arirang.ph">
+    <title lang="en">Koreans Are Weird!?</title>
+    <desc lang="en">Koreans Are Weird!?</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="Arirang.ph">
+    <title lang="en">The Art Of Pairing</title>
+    <desc lang="en">The Art Of Pairing.</desc>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228162000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">K-Culture Minutes: K-Now.</desc>
+  </programme>
+  <programme start="20261228162000 +0000" stop="20261228163000 +0000" channel="Arirang.ph">
+    <title lang="en">Heritage Walks With Little Friend</title>
+    <desc lang="en">Heritage Walks With Little Friend.</desc>
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="Arirang.ph">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">Countryside Escape.</desc>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="Arirang.ph">
+    <title lang="en">Performarts Reload</title>
+    <desc lang="en">Performarts Reload.</desc>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="Arirang.ph">
+    <title lang="en">Smartbiz Accelerators</title>
+    <desc lang="en">Smartbiz Accelerators.</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="Arirang.ph">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">Within The Frame.</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228195000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Now</title>
+    <desc lang="en">K-Culture Minutes: K-Now.</desc>
+  </programme>
+  <programme start="20261228195000 +0000" stop="20261228200000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228202000 +0000" channel="Arirang.ph">
+    <title lang="en">Korea Travelogue 6(20분)</title>
+    <desc lang="en">Korea Travelogue 6(20분).</desc>
+  </programme>
+  <programme start="20261228202000 +0000" stop="20261228203000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228205000 +0000" channel="Arirang.ph">
+    <title lang="en">The Grand Heritage K-Asmr</title>
+    <desc lang="en">The Grand Heritage K-Asmr.</desc>
+  </programme>
+  <programme start="20261228205000 +0000" stop="20261228210000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="Arirang.ph">
+    <title lang="en">Performarts Reload</title>
+    <desc lang="en">Performarts Reload.</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="Arirang.ph">
+    <title lang="en">With Science, We Live</title>
+    <desc lang="en">With Science, We Live.</desc>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228225000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Arts Artists</title>
+    <desc lang="en">K-Arts Artists.</desc>
+  </programme>
+  <programme start="20261228225000 +0000" stop="20261228230000 +0000" channel="Arirang.ph">
+    <title lang="en">Heritage Walks With Little Friend</title>
+    <desc lang="en">Heritage Walks With Little Friend.</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="Arirang.ph">
+    <title lang="en">Home Explorers 3</title>
+    <desc lang="en">Home Explorers 3.</desc>
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261228235000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">K-Culture Minutes: K-People.</desc>
+  </programme>
+  <programme start="20261228235000 +0000" stop="20261229000000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="Arirang.ph">
+    <title lang="en">Diplomat's Archive: Hidden Stories</title>
+    <desc lang="en">Diplomat's Archive: Hidden Stories.</desc>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229005000 +0000" channel="Arirang.ph">
+    <title lang="en">Korea Travelogue 6(20분)</title>
+    <desc lang="en">Korea Travelogue 6(20분).</desc>
+  </programme>
+  <programme start="20261229005000 +0000" stop="20261229010000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="Arirang.ph">
+    <title lang="en">New Day At Arirang</title>
+    <desc lang="en">New Day At Arirang.</desc>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="Arirang.ph">
+    <title lang="en">Culture Crunch</title>
+    <desc lang="en">Culture Crunch.</desc>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang News 12:00</title>
+    <desc lang="en">Arirang News 12:00.</desc>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="Arirang.ph">
+    <title lang="en">Diplomat's Archive: Hidden Stories</title>
+    <desc lang="en">Diplomat's Archive: Hidden Stories.</desc>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="Arirang.ph">
+    <title lang="en">Home Explorers 3</title>
+    <desc lang="en">Home Explorers 3.</desc>
+  </programme>
+  <programme start="20261229063000 +0000" stop="20261229065000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">K-Culture Minutes: K-People.</desc>
+  </programme>
+  <programme start="20261229065000 +0000" stop="20261229070000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229072000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261229072000 +0000" stop="20261229073000 +0000" channel="Arirang.ph">
+    <title lang="en">Koreans Are Weird!?</title>
+    <desc lang="en">Koreans Are Weird!?</desc>
+  </programme>
+  <programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="Arirang.ph">
+    <title lang="en">Diplomat's Archive: Hidden Stories</title>
+    <desc lang="en">Diplomat's Archive: Hidden Stories.</desc>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="Arirang.ph">
+    <title lang="en">The Daily Report</title>
+    <desc lang="en">The Daily Report.</desc>
+  </programme>
+  <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="Arirang.ph">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Press Perspective.</desc>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="Arirang.ph">
+    <title lang="en">With Science, We Live</title>
+    <desc lang="en">With Science, We Live.</desc>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="Arirang.ph">
+    <title lang="en">Diplomat's Archive: Hidden Stories</title>
+    <desc lang="en">Diplomat's Archive: Hidden Stories.</desc>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="Arirang.ph">
+    <title lang="en">Newscenter</title>
+    <desc lang="en">Newscenter.</desc>
+  </programme>
+  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="Arirang.ph">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">Within The Frame.</desc>
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261229123000 +0000" stop="20261229125000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">K-Culture Minutes: K-People.</desc>
+  </programme>
+  <programme start="20261229125000 +0000" stop="20261229130000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="Arirang.ph">
+    <title lang="en">Press Perspective</title>
+    <desc lang="en">Press Perspective.</desc>
+  </programme>
+  <programme start="20261229143000 +0000" stop="20261229145000 +0000" channel="Arirang.ph">
+    <title lang="en">The Grand Heritage K-Asmr</title>
+    <desc lang="en">The Grand Heritage K-Asmr.</desc>
+  </programme>
+  <programme start="20261229145000 +0000" stop="20261229150000 +0000" channel="Arirang.ph">
+    <title lang="en">Koreans Are Weird!?</title>
+    <desc lang="en">Koreans Are Weird!?</desc>
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="Arirang.ph">
+    <title lang="en">News Generation</title>
+    <desc lang="en">News Generation.</desc>
+  </programme>
+  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="Arirang.ph">
+    <title lang="en">Home Explorers 3</title>
+    <desc lang="en">Home Explorers 3.</desc>
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261229162000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">K-Culture Minutes: K-People.</desc>
+  </programme>
+  <programme start="20261229162000 +0000" stop="20261229163000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="Arirang.ph">
+    <title lang="en">Countryside Escape</title>
+    <desc lang="en">Countryside Escape.</desc>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Dive</title>
+    <desc lang="en">K-Culture Dive.</desc>
+  </programme>
+  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="Arirang.ph">
+    <title lang="en">Diplomat's Archive: Hidden Stories</title>
+    <desc lang="en">Diplomat's Archive: Hidden Stories.</desc>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="Arirang.ph">
+    <title lang="en">Within The Frame</title>
+    <desc lang="en">Within The Frame.</desc>
+  </programme>
+  <programme start="20261229193000 +0000" stop="20261229195000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-People</title>
+    <desc lang="en">K-Culture Minutes: K-People.</desc>
+  </programme>
+  <programme start="20261229195000 +0000" stop="20261229200000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229202000 +0000" channel="Arirang.ph">
+    <title lang="en">Korea Travelogue 6(20분)</title>
+    <desc lang="en">Korea Travelogue 6(20분).</desc>
+  </programme>
+  <programme start="20261229202000 +0000" stop="20261229203000 +0000" channel="Arirang.ph">
+    <title lang="en">Exploring Korean Literature B</title>
+    <desc lang="en">Exploring Korean Literature B.</desc>
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229205000 +0000" channel="Arirang.ph">
+    <title lang="en">The Grand Heritage K-Asmr</title>
+    <desc lang="en">The Grand Heritage K-Asmr.</desc>
+  </programme>
+  <programme start="20261229205000 +0000" stop="20261229210000 +0000" channel="Arirang.ph">
+    <title lang="en">Arirang Special</title>
+    <desc lang="en">Arirang Special.</desc>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Arirang.ph">
+    <title lang="en">Gugak The Music Of Korea</title>
+    <desc lang="en">Gugak The Music Of Korea.</desc>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="Arirang.ph">
+    <title lang="en">Premium Collection</title>
+    <desc lang="en">Premium Collection.</desc>
+  </programme>
+  <programme start="20261229223000 +0000" stop="20261229225000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Arts Artists</title>
+    <desc lang="en">K-Arts Artists.</desc>
+  </programme>
+  <programme start="20261229225000 +0000" stop="20261229230000 +0000" channel="Arirang.ph">
+    <title lang="en">Heritage Walks With Little Friend</title>
+    <desc lang="en">Heritage Walks With Little Friend.</desc>
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="Arirang.ph">
+    <title lang="en">Moo No Plan</title>
+    <desc lang="en">Moo No Plan.</desc>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261229235000 +0000" channel="Arirang.ph">
+    <title lang="en">K-Culture Minutes: K-Market</title>
+    <desc lang="en">K-Culture Minutes: K-Market.</desc>
+  </programme>
+  <programme start="20261229235000 +0000" stop="20261230000000 +0000" channel="Arirang.ph">
+    <title lang="en">Hello, K-Heritage</title>
+    <desc lang="en">Hello, K-Heritage.</desc>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="Bloomberg.ph">
     <title lang="en">Bloomberg TV</title>
@@ -1485,228 +1837,7 @@
     <title lang="en">Bloomberg TV</title>
     <desc lang="en">Bloomberg TV.</desc>
   </programme>
-  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Ang TV The Movie (The Adarna Adventure)</title>
-    <desc lang="en">A fantasy story about a group of kids who are fond of listening to fairy tales, their favorite being \"Ang Ibong Adarna\", which they are able to live when they are mysteriously transported to the magic bird's home, the enchanting world of Berbanya. There they meet Prinsipe Juan and help him with his mission to save the land and cure his father, the King. This can only be accomplished if they can get hold of the magical and elusive bird, the Ibong Adarna, who is actually a princess under a curse.</desc>
-    <credits>
-      <director>Johnny Manahan</director>
-      <actor>Tirso Cruz III</actor>
-      <actor>Nida Blanca</actor>
-      <actor>Patrick Garcia</actor>
-      <actor>Jolina Magdangal</actor>
-      <actor>Gio Alvarez</actor>
-      <actor>Paolo Contis</actor>
-      <actor>CJ Ramos</actor>
-      <actor>Angelica Panganiban</actor>
-      <actor>Teresa Loyzaga</actor>
-      <actor>Jean Saburit</actor>
-      <actor>Subas Herrero</actor>
-      <actor>Johnny Manahan</actor>
-      <actor>Joy Viado</actor>
-      <actor>Guila Alvarez</actor>
-      <actor>Katya Santos</actor>
-      <actor>Marc Solis</actor>
-      <actor>John Prats</actor>
-      <actor>Baron Geisler</actor>
-      <actor>Nikka Valencia</actor>
-      <actor>Rica Peralejo</actor>
-      <actor>John Lapus</actor>
-      <actor>Andrea del Rosario</actor>
-      <producer>Malou N. Santos</producer>
-    </credits>
-    <date>1996</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <country lang="en">Philippines</country>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226140000 +0800" channel="Cinema.One.ph">
-    <title lang="en">D' Anothers</title>
-    <desc lang="en">Hesus Resurreccion, a total scaredy cat who lives with his social-climbing aunt and two rowdy cousins, inherits an abandoned mansion. Coincidentally, the said location serves as a portal to the afterlife for the stranded ghosts, and they know that Hesus is \"The One\" who would open it. If he didn't, the ghosts would turn into cockroaches.</desc>
-    <credits>
-      <actor>Pokwang</actor>
-      <actor>Vhong Navarro</actor>
-      <actor>Toni Gonzaga</actor>
-      <actor>Michelle Madrigal</actor>
-      <actor>Neri Naig</actor>
-      <actor>Dominic Ochoa</actor>
-      <actor>John Prats</actor>
-      <actor>Roxanne Guinoo</actor>
-      <actor>Jhong Hilario</actor>
-      <actor>Joross Gamboa</actor>
-      <actor>Jaime Fabregas</actor>
-      <actor>Arlene Muhlach</actor>
-      <actor>Archie Alemania</actor>
-      <actor>Tado</actor>
-      <actor>Bella Flores</actor>
-      <actor>Odette Khan</actor>
-      <actor>Pinky Amador</actor>
-      <actor>Johnny Revilla</actor>
-      <actor>Dennis Padilla</actor>
-      <actor>Marjorie Barretto</actor>
-      <actor>Mosang</actor>
-      <actor>Jojit Lorenzo</actor>
-      <actor>Rufa Mae Quinto</actor>
-      <actor>Piolo Pascual</actor>
-      <actor>Marnie Lapus</actor>
-      <producer>Elma S. Medua</producer>
-      <producer>Malou N. Santos</producer>
-    </credits>
-    <date>2005</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Horror</category>
-    <icon src="http://www.clickthecity.com/movies/img/8975.jpg" />
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261226140000 +0800" stop="20261226160000 +0800" channel="Cinema.One.ph">
-    <title lang="en">#Walang Forever</title>
-    <desc lang="en">Mia, a celebrated writer of romantic-comedy films, is at a turning point in her life which makes it difficult for her to believe that love could last. Everything comes to a head when Ethan returns, only for her to find out that he has become a cynic of lasting love because she broke his heart.</desc>
-    <credits>
-      <director>Dan Villegas</director>
-      <actor>Jennylyn Mercado</actor>
-      <actor>Jericho Rosales</actor>
-      <actor>Lorna Tolentino</actor>
-      <actor>Matet de Leon</actor>
-      <actor>Jerald Napoles</actor>
-      <actor>Kim Molina</actor>
-      <actor>Nico Antonio</actor>
-      <actor>Pepe Herrera</actor>
-      <actor>Cai Cortez</actor>
-      <actor>Juan Miguel Severo</actor>
-      <actor>Sebastian Castro</actor>
-      <actor>Dionne Monsanto</actor>
-      <producer>Joji Alonso</producer>
-      <producer>Bianca Balbuena</producer>
-    </credits>
-    <date>2015</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>2.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261226160000 +0800" stop="20261226180000 +0800" channel="Cinema.One.ph">
-    <title lang="en">The Amazing Praybeyt Benjamin</title>
-    <desc lang="en">A soldier who once saved the entire country is assigned to guard a genius child whose intellect is needed to foil the plans of an evil villain.</desc>
-    <credits>
-      <director>Wenn V. Deramas</director>
-      <actor>Vice Ganda</actor>
-      <actor>Richard Yap</actor>
-      <actor>Alex Gonzaga</actor>
-      <actor>Tom Rodriguez</actor>
-      <actor>Al Tantay</actor>
-      <actor>Eddie Garcia</actor>
-      <actor>Ricky Rivero</actor>
-      <actor>Nikki Valdez</actor>
-      <actor>DJ Durano</actor>
-      <actor>Kean Cipriano</actor>
-      <actor>Jojit Lorenzo</actor>
-      <actor>Malou de Guzman</actor>
-      <actor>Boom Labrusca</actor>
-      <actor>Dennis Padilla</actor>
-      <actor>Mike Lloren</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <icon src="http://www.clickthecity.com/movies/img/14857.jpg" />
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>1.5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="Cinema.One.ph">
-    <title lang="en">The B Side</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226210000 +0800" channel="Cinema.One.ph">
-    <title lang="en">She's Dating The Gangster</title>
-    <desc lang="en">Seventeen-year-old Athena Dizon unwittingly plays a trick on resident heartthrob and bad boy Kenji de los Reyes. All of a sudden, she finds herself pretending to be his girlfriend to make an ex jealous; however, she falls in love with him.</desc>
-    <credits>
-      <director>Cathy Garcia-Molina</director>
-      <actor>Kathryn Bernardo</actor>
-      <actor>Daniel Padilla</actor>
-      <actor>Khalil Ramos</actor>
-      <actor>Richard Gomez</actor>
-      <actor>Dawn Zulueta</actor>
-      <actor>Sofia Andres</actor>
-      <actor>Igi Boy Flores</actor>
-      <actor>John James Uy</actor>
-      <actor>Arnold Reyes</actor>
-      <actor>Nina Dolino</actor>
-      <actor>Justin Gonzales</actor>
-      <actor>Elisse Joson</actor>
-      <producer>Malou N. Santos</producer>
-    </credits>
-    <date>2014</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <icon src="http://www.clickthecity.com/movies/img/14552.jpg" />
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>3.5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226230000 +0800" channel="Cinema.One.ph">
-    <title lang="en">The Iron Mask: Journey To China</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Fantasy</category>
-  </programme>
-  <programme start="20261226230000 +0800" stop="20261227010000 +0800" channel="Cinema.One.ph">
-    <title lang="en">Love is Blind</title>
-    <desc lang="en">Wade is a spoiled bachelor, who turns his back on sassy girlfriend Maggie when he meets Fe, a hotel intern who looks so much like his ex-girlfriend. Unknown to Wade, Fe’s secret weapon is a love potion, which transforms her into Maggie’s character every time she and Wade meet.</desc>
-    <credits>
-      <director>Jason Paul Laxamana</director>
-      <actor>Derek Ramsay</actor>
-      <actor>Solenn Heussaff</actor>
-      <actor>Kiray Celis</actor>
-      <actor>Kean Cipriano</actor>
-      <actor>Chynna Ortaleza</actor>
-      <actor>Niña Jose</actor>
-      <actor>Jef Gaitan</actor>
-      <actor>Albert Sumaya Jr.</actor>
-      <actor>Beverly Salviejo</actor>
-      <actor>Johnny Revilla</actor>
-      <actor>Kiko Matos</actor>
-      <actor>Lemuel Pelayo</actor>
-      <actor>Izzy Canillo</actor>
-      <actor>EJ Jallorina</actor>
-      <actor>Maey Bautista</actor>
-      <actor>Lawrence Yap</actor>
-      <writer>Jason Paul Laxamana</writer>
-    </credits>
-    <date>2016</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>2.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261227010000 +0800" stop="20261227030000 +0800" channel="Cinema.One.ph">
+  <programme start="20261226010000 +0800" stop="20261226030000 +0800" channel="Cinema.One.ph">
     <title lang="en">Kakabakaba Ka Ba?</title>
     <desc lang="en">In a spoof on the contemporary sacred cons, two yuppy couples get entangled with warring smugglers of dope that include fake priests and nuns as well as Japanese and Chinese agents.</desc>
     <credits>
@@ -1731,67 +1862,6 @@
     <category lang="en">Comedy</category>
     <icon src="http://www.clickthecity.com/movies/img/3232.jpg" />
     <country lang="en">Philippines</country>
-  </programme>
-  <programme start="20261226103000 +0800" stop="20261226112500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Ozark Law</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226112500 +0800" stop="20261226122000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Killer Investigations</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226122000 +0800" stop="20261226131500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Murder In The 21st</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226131500 +0800" stop="20261226141000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">My Strange Arrest S2</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226141000 +0800" stop="20261226150500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">K9 PD With Jim Belushi</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226150500 +0800" stop="20261226160000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Undercover: Caught On Tape</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226160000 +0800" stop="20261226165000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Sleeping With A Killer S2</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226165000 +0800" stop="20261226174000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Interrogation Raw S3</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226174000 +0800" stop="20261226183000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Cold Case Files: DNA Speaks</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226183000 +0800" stop="20261226192500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">The Jars Murderer</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226192500 +0800" stop="20261226195000 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">K9 PD With Jim Belushi</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226195000 +0800" stop="20261226201500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Interrogation Cam</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226201500 +0800" stop="20261226210500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">After The First 48 S15</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226210500 +0800" stop="20261226215500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Cold Case Files: Dead West</title>
-    <category lang="en">Crime-Mystery</category>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226215500 +0800" stop="20261226224500 +0800" channel="Crime.Investigation.ph">
-    <title lang="en">Cold Case Files: Murder In The Bayou</title>
-    <category lang="en">Documentary</category>
   </programme>
   <programme start="20261226224500 +0800" stop="20261226233500 +0800" channel="Crime.Investigation.ph">
     <title lang="en">City Confidential S9</title>
@@ -1818,169 +1888,20 @@
     <title lang="en">Interrogation Raw S3</title>
     <category lang="en">Documentary</category>
   </programme>
-  <programme start="20261226104500 +0800" stop="20261226111500 +0800" channel="GMA.ph">
-    <title lang="en">Dami Mong Alam, Kuya Kim</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226111500 +0800" stop="20261226120000 +0800" channel="GMA.ph">
-    <title lang="en">Pera-Paraan</title>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226143000 +0800" channel="GMA.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226151500 +0800" channel="GMA.ph">
-    <title lang="en">Born To Shine</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226151500 +0800" stop="20261226160500 +0800" channel="GMA.ph">
-    <title lang="en">Tadhana</title>
-  </programme>
-  <programme start="20261226160500 +0800" stop="20261226164500 +0800" channel="GMA.ph">
-    <title lang="en">Barangay Love Stories</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226164500 +0800" stop="20261226173000 +0800" channel="GMA.ph">
-    <title lang="en">Farm to Table</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261226173000 +0800" stop="20261226181500 +0800" channel="GMA.ph">
-    <title lang="en">24 Oras Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226181500 +0800" stop="20261226191500 +0800" channel="GMA.ph">
-    <title lang="en">Pinoy Big Brother Collab Edition 3.0</title>
-    <category lang="en">Reality</category>
-  </programme>
-  <programme start="20261226191500 +0800" stop="20261226201500 +0800" channel="GMA.ph">
-    <title lang="en">Pepito Manaloto: Tuloy Ang Kuwento</title>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261226201500 +0800" stop="20261226213000 +0800" channel="GMA.ph">
-    <title lang="en">Magpakailanman</title>
-  </programme>
-  <programme start="20261226213000 +0800" stop="20261226221500 +0800" channel="GMA.ph">
-    <title lang="en">Daig Kayo Ng Lola Ko</title>
-  </programme>
-  <programme start="20261226221500 +0800" stop="20261226230000 +0800" channel="GMA.ph">
-    <title lang="en">I-Witness</title>
-    <category lang="en">Infotainment</category>
-  </programme>
   <programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="GMA.ph">
     <title lang="en">Reporter's Notebook</title>
-  </programme>
-  <programme start="20261226110000 +0800" stop="20261226120000 +0800" channel="GTV.ph">
-    <title lang="en">Saturday Cinema Hits</title>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226143000 +0800" channel="GTV.ph">
-    <title lang="en">Noontime Movie Hits</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226151500 +0800" channel="GTV.ph">
-    <title lang="en">Born To Shine</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226151500 +0800" stop="20261226173000 +0800" channel="GTV.ph">
-    <title lang="en">Afternoon Movie Break</title>
-  </programme>
-  <programme start="20261226173000 +0800" stop="20261226181500 +0800" channel="GTV.ph">
-    <title lang="en">24 Oras Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226181500 +0800" stop="20261226201500 +0800" channel="GTV.ph">
-    <title lang="en">G! Flicks</title>
-    <category lang="en">Teens</category>
-  </programme>
-  <programme start="20261226201500 +0800" stop="20261226210000 +0800" channel="GTV.ph">
-    <title lang="en">Pinas Sarap</title>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226214500 +0800" channel="GTV.ph">
-    <title lang="en">Good News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226214500 +0800" stop="20261226223000 +0800" channel="GTV.ph">
-    <title lang="en">Daig Kayo Ng Lola Ko</title>
   </programme>
   <programme start="20261226223000 +0800" stop="20261226231500 +0800" channel="GTV.ph">
     <title lang="en">Celeste: Unscripted</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Lastikman</title>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Home Along Da Riles</title>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261226130000 +0800" stop="20261226143000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Saan Ka Man Naroroon</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226163000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Love Ko Si Babe</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-  </programme>
-  <programme start="20261226163000 +0800" stop="20261226171500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Wansapanataym</title>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Kids/Family</category>
-  </programme>
-  <programme start="20261226171500 +0800" stop="20261226181500 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Oki Doki Doc</title>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261226181500 +0800" stop="20261226203000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Familia Zaragoza</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226203000 +0800" stop="20261227000000 +0800" channel="Jeepney.TV.ph">
-    <title lang="en">Sa Piling Mo</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261227000000 +0800" stop="20261227013000 +0800" channel="Jeepney.TV.ph">
+  <programme start="20261226000000 +0800" stop="20261226013000 +0800" channel="Jeepney.TV.ph">
     <title lang="en">ASAP Remix</title>
     <category lang="en">Variety Show</category>
   </programme>
-  <programme start="20261227013000 +0800" stop="20261227040000 +0800" channel="Jeepney.TV.ph">
+  <programme start="20261226013000 +0800" stop="20261226040000 +0800" channel="Jeepney.TV.ph">
     <title lang="en">Darating Ang Umaga</title>
     <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226101500 +0800" stop="20261226120000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Blockbuster Sa Umaga</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226143000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226161500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Aksyon Sabado</title>
-  </programme>
-  <programme start="20261226161500 +0800" stop="20261226170000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Tao Po!</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226174500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">SOCO</title>
-  </programme>
-  <programme start="20261226174500 +0800" stop="20261226184500 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">TV Patrol Sabado</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226184500 +0800" stop="20261226193000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Ibang Level 'To</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226193000 +0800" stop="20261226203000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Kapamilya Deal Or No Deal S6</title>
-    <category lang="en">Game</category>
-  </programme>
-  <programme start="20261226203000 +0800" stop="20261226223000 +0800" channel="Kapamilya.Channel.ph">
-    <title lang="en">Share The Blessing Ngayong Pasko: The 2026 Christmas Special</title>
-    <category lang="en">Special</category>
   </programme>
   <programme start="20261226223000 +0800" stop="20261226233000 +0800" channel="Kapamilya.Channel.ph">
     <title lang="en">Matteo G Primetime</title>
@@ -3010,192 +2931,35 @@
     <title lang="en">Moonbug</title>
     <desc lang="en">Moonbug.</desc>
   </programme>
-  <programme start="20261226110000 +0800" stop="20261226120000 +0800" channel="Net.25.ph">
-    <title lang="en">Lutong Daza</title>
-    <category lang="en">Reality</category>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226123000 +0800" channel="Net.25.ph">
-    <title lang="en">Musiko</title>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261226123000 +0800" stop="20261226130000 +0800" channel="Net.25.ph">
-    <title lang="en">Together In Harmony</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226130000 +0800" stop="20261226140000 +0800" channel="Net.25.ph">
-    <title lang="en">Letters and Music</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="Net.25.ph">
-    <title lang="en">AveNEU</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="Net.25.ph">
-    <title lang="en">Negosyuniversity</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="Net.25.ph">
-    <title lang="en">INCinema</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226160000 +0800" stop="20261226170000 +0800" channel="Net.25.ph">
-    <title lang="en">Mata Ng Agila Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="Net.25.ph">
-    <title lang="en">Landmarks</title>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="Net.25.ph">
-    <title lang="en">Responde: Mata Ng Mamamayan</title>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="Net.25.ph">
-    <title lang="en">May For Ever</title>
-  </programme>
-  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="Net.25.ph">
-    <title lang="en">Oh No, Its B.O.!</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226230000 +0800" channel="Net.25.ph">
-    <title lang="en">Sine Throwback</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="Net.25.ph">
-    <title lang="en">Letters and Music</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261227000000 +0800" stop="20261227003000 +0800" channel="Net.25.ph">
+  <programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="Net.25.ph">
     <title lang="en">That's in the Bible</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261227003000 +0800" stop="20261227010000 +0800" channel="Net.25.ph">
+  <programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="Net.25.ph">
     <title lang="en">A Mensagem</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261227010000 +0800" stop="20261227013000 +0800" channel="Net.25.ph">
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="Net.25.ph">
     <title lang="en">INC international Edition</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="Net.25.ph">
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="Net.25.ph">
     <title lang="en">Gabay Sa Mabuting Asal</title>
   </programme>
-  <programme start="20261227020000 +0800" stop="20261227023000 +0800" channel="Net.25.ph">
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="Net.25.ph">
     <title lang="en">Executive News Feature</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261227023000 +0800" stop="20261227033000 +0800" channel="Net.25.ph">
+  <programme start="20261226023000 +0800" stop="20261226033000 +0800" channel="Net.25.ph">
     <title lang="en">INCinema</title>
     <category lang="en">Special</category>
   </programme>
-  <programme start="20261227033000 +0800" stop="20261227040000 +0800" channel="Net.25.ph">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="Net.25.ph">
     <title lang="en">Turning Point</title>
   </programme>
-  <programme start="20261227040000 +0800" stop="20261227043000 +0800" channel="Net.25.ph">
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="Net.25.ph">
     <title lang="en">Trabaho Ko To</title>
     <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226090000 +0800" stop="20261226111500 +0800" channel="PBO.ph">
-    <title lang="en">Miracle In Cell No.7</title>
-    <desc lang="en">Joselito is a mentally-challenged man who is wrongfully charged with sexually assaulting and murdering a little girl. In prison, he becomes friends with his fellow inmates and together they form a plan to smuggle his young daughter inside the cell! Years after, his daughter becomes a lawyer and is determined to prove her father's innocence.</desc>
-    <credits>
-      <director>Nuel C. Naval</director>
-      <actor>Aga Muhlach</actor>
-      <actor>Bela Padilla</actor>
-      <actor>Xia Vigor</actor>
-      <actor>John Arcilla</actor>
-      <actor>JC Santos</actor>
-      <actor>Joel Torre</actor>
-      <actor>Mon Confiado</actor>
-      <actor>Jojit Lorenzo</actor>
-      <actor>Soliman Cruz</actor>
-      <actor>Mayton Eugenio</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261226111500 +0800" stop="20261226131500 +0800" channel="PBO.ph">
-    <title lang="en">Urban Rangers</title>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-  </programme>
-  <programme start="20261226131500 +0800" stop="20261226153000 +0800" channel="PBO.ph">
-    <title lang="en">Hindi Ako Ander, Tanong Mo Kay Kumander</title>
-    <credits>
-      <actor>Bing Loyzaga</actor>
-      <actor>Pilita Corrales</actor>
-    </credits>
-    <date>1996</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261226153000 +0800" stop="20261226170000 +0800" channel="PBO.ph">
-    <title lang="en">Para Kang Papa Mo</title>
-    <desc lang="en">In the vibrant 1990s Philippines, the infectious trend of village-level dance contests echoes through communities. Young talents Anton, Ric, and Jose are at the heart of it. Their dance crew rules the local scene, their passion igniting the stage with each performance. Yet, envy lurks in the shadows, a malicious force conspiring to dismantle their dreams.</desc>
-    <credits>
-      <director>Darryl  Yap</director>
-      <actor>Mark Anthony Fernandez</actor>
-      <actor>Jao Mapa</actor>
-      <actor>Eric Fructuoso</actor>
-      <actor>Ruby Ruiz</actor>
-      <actor>Zeus Collins</actor>
-      <actor>Rose Van Ginkel</actor>
-      <actor>Gerhard Acao</actor>
-      <writer>Darryl  Yap</writer>
-      <producer>Veronique del Rosario-Corpus</producer>
-    </credits>
-    <date>2023</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>R-13</value>
-    </rating>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226190000 +0800" channel="PBO.ph">
-    <title lang="en">Yung Libro Sa Napanood Ko</title>
-    <credits>
-      <director>Bela Padilla</director>
-      <actor>Lorna Tolentino</actor>
-      <actor>Bela Padilla</actor>
-      <actor>Yoo Min-Gon</actor>
-      <actor>Boboy Garovillo</actor>
-      <producer>Veronique del Rosario-Corpus</producer>
-      <producer>Vic Del Rosario Jr.</producer>
-    </credits>
-    <date>2023</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Romance</category>
-    <country lang="en">Philippines</country>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="PBO.ph">
-    <title lang="en">Anong Ganap?</title>
-  </programme>
-  <programme start="20261226193000 +0800" stop="20261226213000 +0800" channel="PBO.ph">
-    <title lang="en">My Sassy Girl</title>
-    <credits>
-      <actor>Jesse Bradford</actor>
-      <actor>Joanna Gleason</actor>
-    </credits>
-    <date>2008</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <icon src="http://www.clickthecity.com/movies/img/11238.jpg" />
-    <rating system="MTRCB">
-      <value>G</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>2.5</value>
-    </star-rating>
   </programme>
   <programme start="20261226213000 +0800" stop="20261226233000 +0800" channel="PBO.ph">
     <title lang="en">S.O.N.S. (Sons of Nanay Sabel)</title>
@@ -3243,82 +3007,11 @@
       <value>R</value>
     </rating>
   </programme>
-  <programme start="20261226080000 +0800" stop="20261226130000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">A Kiss in The Rain</title>
-  </programme>
-  <programme start="20261226130000 +0800" stop="20261226180000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Rebelde</title>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226200000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Admins</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226200000 +0800" stop="20261226220000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">The Beatles: Eight Days A Week - The Touring Years</title>
-    <desc lang="en">A documentary following the legendary band The Beatles during their years touring the world at the height of Beatlemania.</desc>
-    <credits>
-      <director>Ron Howard</director>
-      <actor>Paul McCartney</actor>
-      <actor>Ringo Starr</actor>
-      <actor>George Harrison</actor>
-      <actor>John Lennon</actor>
-    </credits>
-    <date>2016</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Musical</category>
-    <rating system="MTRCB">
-      <value>PG</value>
-    </rating>
-    <star-rating system="Critics">
-      <value>3.5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261226220000 +0800" stop="20261227000000 +0800" channel="Solar.Flix.ph">
-    <title lang="en">Minuscule</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261227000000 +0800" stop="20261227020000 +0800" channel="Solar.Flix.ph">
+  <programme start="20261226000000 +0800" stop="20261226020000 +0800" channel="Solar.Flix.ph">
     <title lang="en">Ang Tipo Kong Babae</title>
   </programme>
-  <programme start="20261227020000 +0800" stop="20261227040000 +0800" channel="Solar.Flix.ph">
+  <programme start="20261226020000 +0800" stop="20261226040000 +0800" channel="Solar.Flix.ph">
     <title lang="en">Lost and Found Command</title>
-  </programme>
-  <programme start="20261226093000 +0800" stop="20261226112500 +0800" channel="TV5.ph">
-    <title lang="en">Blockbuster Sa Umaga</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226112500 +0800" stop="20261226142500 +0800" channel="TV5.ph">
-    <title lang="en">Eat Bulaga</title>
-    <category lang="en">Comedy</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261226142500 +0800" stop="20261226151000 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Pilipinas Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226151000 +0800" stop="20261226170000 +0800" channel="TV5.ph">
-    <title lang="en">Cine Cinco Hit Na Hit</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="TV5.ph">
-    <title lang="en">Frontline Pilipinas Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226193000 +0800" channel="TV5.ph">
-    <title lang="en">Vibe Plus</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226193000 +0800" stop="20261226203000 +0800" channel="TV5.ph">
-    <title lang="en">Kapamilya Deal Or No Deal</title>
-  </programme>
-  <programme start="20261226203000 +0800" stop="20261226213000 +0800" channel="TV5.ph">
-    <title lang="en">Maalaala Mo Kaya</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226213000 +0800" stop="20261226223000 +0800" channel="TV5.ph">
-    <title lang="en">Matteo G Primetime</title>
-    <category lang="en">Special</category>
   </programme>
   <programme start="20261226223000 +0800" stop="20261226233000 +0800" channel="TV5.ph">
     <title lang="en">America's Got Talent 20</title>
@@ -3579,124 +3272,15 @@
     <title lang="en">SUPERBOUTS</title>
     <desc lang="en">SUPERBOUTS.</desc>
   </programme>
-  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Apoy Sa Lupang Hinirang</title>
-    <desc lang="en">A big-screen adaptation of D.G. Salonga's novel serialized in Tagalog Klasiks.</desc>
-    <credits>
-      <director>Mauro Gia Samonte</director>
-      <actor>Bernard Bonnin</actor>
-      <actor>Jestoni Alarcon</actor>
-      <actor>Rina Reyes</actor>
-      <actor>Renato Del Prado</actor>
-      <actor>Cris Daluz</actor>
-      <actor>Flora Gasser</actor>
-      <actor>Robert Miller</actor>
-    </credits>
-    <date>1990</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <category lang="en">Drama</category>
-    <country lang="en">Philippines</country>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226140000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Working Boys</title>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-  </programme>
-  <programme start="20261226140000 +0800" stop="20261226160000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Bondying</title>
-    <credits>
-      <director>Mike Relon Makiling</director>
-    </credits>
-    <date>1989</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226160000 +0800" stop="20261226180000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Epimaco Velasco</title>
-    <credits>
-      <actor>Fernando Poe Jr.</actor>
-      <actor>Ariosto Reyes Jr.</actor>
-      <actor>Dick Israel</actor>
-    </credits>
-    <category lang="en">Action/Adventure</category>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Non-fiction</category>
-  </programme>
-  <programme start="20261226180000 +0800" stop="20261226200000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Trabaho Lang Dear Walang Personalan</title>
-  </programme>
-  <programme start="20261226200000 +0800" stop="20261226220000 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Do Re Mi</title>
-    <date>1996</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Musical</category>
-    <country lang="en">Philippines</country>
-  </programme>
-  <programme start="20261226220000 +0800" stop="20261227001500 +0800" channel="VIVA.Cinema.ph">
-    <title lang="en">Abrakadabra</title>
-    <credits>
-      <actor>Dolphy</actor>
-      <actor>Willie Revillame</actor>
-      <actor>Miguel Rodriguez</actor>
-    </credits>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Fantasy</category>
-  </programme>
-  <programme start="20261227001500 +0800" stop="20261227020000 +0800" channel="VIVA.Cinema.ph">
+  <programme start="20261226001500 +0800" stop="20261226020000 +0800" channel="VIVA.Cinema.ph">
     <title lang="en">Amo</title>
   </programme>
-  <programme start="20261227020000 +0800" stop="20261227040000 +0800" channel="VIVA.Cinema.ph">
+  <programme start="20261226020000 +0800" stop="20261226040000 +0800" channel="VIVA.Cinema.ph">
     <title lang="en">Kolehiyala</title>
     <credits>
       <director>Eddie Rodriguez</director>
     </credits>
     <category lang="en">Drama</category>
     <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Blockbuster Sa Umaga</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226120000 +0800" stop="20261226143000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">It's Showtime</title>
-    <category lang="en">Game</category>
-    <category lang="en">Variety Show</category>
-  </programme>
-  <programme start="20261226143000 +0800" stop="20261226161500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Aksyon Sabado</title>
-  </programme>
-  <programme start="20261226161500 +0800" stop="20261226170000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Tao Po!</title>
-    <category lang="en">Documentary</category>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226174500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">SOCO</title>
-  </programme>
-  <programme start="20261226174500 +0800" stop="20261226184500 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">TV Patrol Weekend</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261226184500 +0800" stop="20261226193000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Ibang Level 'To</title>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261226193000 +0800" stop="20261226203000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Kapamilya Deal Or No Deal S6</title>
-    <category lang="en">Game</category>
-  </programme>
-  <programme start="20261226203000 +0800" stop="20261226213000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Maalaala Mo Kaya</title>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261226213000 +0800" stop="20261226223000 +0800" channel="a2z.Channel.11.ph">
-    <title lang="en">Matteo G Primetime</title>
-    <category lang="en">Special</category>
   </programme>
   </tv>
